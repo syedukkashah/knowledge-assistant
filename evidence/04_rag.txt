@@ -1,0 +1,22 @@
+========================================================================
+Step 4: RAG
+========================================================================
+
+Question: Can I bring my dog to the cafe?
+
+[1] tools from the server: ['search', 'list_documents', 'get_document']
+
+[2] asking the LLM what to do
+    it asked for: search({'query': 'can I bring my dog to the cafe', 'top_k': 5})
+
+[3] calling the tool through the MCP server
+    got 2306 characters back
+
+[4] asking the LLM to answer from them
+
+========================================================================
+Answer
+========================================================================
+Yes, you can bring your dog to the cafe. Dogs are welcome on the small terrace at the top of the stairs, but not inside the room itself. Assistance animals are welcome anywhere.
+
+[stderr]

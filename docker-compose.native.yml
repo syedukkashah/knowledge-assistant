@@ -1,0 +1,6 @@
+# Optional native Python client -> supplied Ollama container, loopback only.
+# docker compose -f docker-compose.yml -f docker-compose.native.yml up -d ollama
+services:
+  ollama:
+    ports:
+      - "127.0.0.1:11434:11434"

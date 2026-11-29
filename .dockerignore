@@ -1,0 +1,15 @@
+.git
+.runtime
+.cache
+.models
+.test_chroma
+evidence
+submission
+.venv
+chroma_db
+__pycache__
+*.pyc
+.pytest_cache
+.claude
+site
+docs

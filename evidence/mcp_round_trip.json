@@ -1,0 +1,34 @@
+{
+  "run_id": "ce7f8a7b46b64813bbc9515e34870cf1",
+  "request_timestamp": "2026-11-29T13:50:28.637895+00:00",
+  "response_timestamp": "2026-11-29T13:50:42.229045+00:00",
+  "request": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "method": "tools/call",
+    "params": {
+      "name": "search",
+      "arguments": {
+        "query": "can I bring a dog",
+        "top_k": 1
+      }
+    }
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+      "content": [
+        {
+          "text": "[1] source: faq.txt; section: ANIMALS; id: faq.txt::animals::0; distance: 0.166341\nThe Wandering Kettle - Questions We Get Asked\n\nANIMALS\n\nDogs are welcome on the small terrace at the top of the stairs, but not\ninside the room itself. There is a water bowl by the terrace door. Assistance\nanimals are welcome anywhere.",
+          "type": "text"
+        }
+      ],
+      "isError": false,
+      "structuredContent": {
+        "result": "[1] source: faq.txt; section: ANIMALS; id: faq.txt::animals::0; distance: 0.166341\nThe Wandering Kettle - Questions We Get Asked\n\nANIMALS\n\nDogs are welcome on the small terrace at the top of the stairs, but not\ninside the room itself. There is a water bowl by the terrace door. Assistance\nanimals are welcome anywhere."
+      }
+    }
+  },
+  "sanitization": "No credentials or secrets present in this fictional-corpus exchange; no content was shortened."
+}

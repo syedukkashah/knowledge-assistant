@@ -1,0 +1,11 @@
+{
+  "description": "Curated successful demonstrations from separate real captures, not a new live batch or an accuracy benchmark. Clearer laptop wording and a single-fact Sunday question differ from primary stress cases, whose failures remain recorded. All selected runs use the same 8B model and one-shot mode.",
+  "selection": [
+    {"topic":"hours","capture":"evidence/rag_hours_8b.json","run_id":"86647a552d4047a29f725b1e9fa9a5c4"},
+    {"topic":"drinks and milk substitutions","capture":"evidence/rag_clear_8b.json","run_id":"4e680c201bb64b44acae84b16f7f69c4"},
+    {"topic":"plant-based food and conditions","capture":"evidence/rag_answers_8b.json","run_id":"0931032ae5504af6977d581584616e42"},
+    {"topic":"laptop work and conditions","capture":"evidence/rag_clear_8b.json","run_id":"67f61686013c42a588ae81dce1934d33"},
+    {"topic":"ordinary dogs and outside seating","capture":"evidence/rag_answers_8b.json","run_id":"17d2208c19d24b40a8bd1cfcc2c59e1b"},
+    {"topic":"unsupported owner mobile number","capture":"evidence/rag_answers_8b.json","run_id":"899cb1469bda496cb83d8deebcb6a42c"}
+  ]
+}

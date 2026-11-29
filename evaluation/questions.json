@@ -1,0 +1,192 @@
+﻿{
+    "version":  1,
+    "description":  "Expected evidence labels for retrieval and answer evaluations. These are evaluation expectations from the source corpus, not observed run results.",
+    "cases":  [
+                  {
+                      "id":  "Q1",
+                      "question":  "What time do you close on Sunday, and when is the last order?",
+                      "topics":  [
+                                     "hours",
+                                     "closing",
+                                     "last order"
+                                 ],
+                      "expected_sources":  [
+                                               "hours_access.txt"
+                                           ],
+                      "required_facts":  [
+                                             "Sunday closing time is 17:00",
+                                             "last order is taken 15 minutes before closing"
+                                         ],
+                      "forbidden_inferences":  [
+                                                   "Do not infer an absolute Sunday last-order clock time without calculating and clearly labeling it",
+                                                   "Do not generalize Sunday\u0027s hours to other days"
+                                               ],
+                      "purpose":  "retrieval"
+                  },
+                  {
+                      "id":  "Q2",
+                      "question":  "How much is a flat white, and can I swap to oat milk?",
+                      "topics":  [
+                                     "drink menu",
+                                     "price",
+                                     "milk substitution"
+                                 ],
+                      "expected_sources":  [
+                                               "menu_drinks.txt",
+                                               "allergens.txt"
+                                           ],
+                      "required_facts":  [
+                                             "Flat white costs $4.00",
+                                             "Oat milk is available at no extra charge",
+                                             "Every espresso drink can be made with oat or soy milk"
+                                         ],
+                      "forbidden_inferences":  [
+                                                   "Do not say substitution changes the price",
+                                                   "Do not claim other drinks can be modified unless sourced"
+                                               ],
+                      "purpose":  "retrieval"
+                  },
+                  {
+                      "id":  "Q3",
+                      "question":  "Which food options are plant-based, and are there conditions?",
+                      "topics":  [
+                                     "food menu",
+                                     "plant-based",
+                                     "dietary conditions"
+                                 ],
+                      "expected_sources":  [
+                                               "menu_food.txt",
+                                               "allergens.txt"
+                                           ],
+                      "required_facts":  [
+                                             "Roasted vegetable and hummus sandwich is fully plant based",
+                                             "Mushroom toast is plant based if butter is left off",
+                                             "Rice porridge is fully plant based",
+                                             "Soup is plant based most days but not always"
+                                         ],
+                      "forbidden_inferences":  [
+                                                   "Do not call all soups plant based",
+                                                   "Do not omit the butter condition for mushroom toast",
+                                                   "Do not infer dietary status for unsourced items"
+                                               ],
+                      "purpose":  "retrieval"
+                  },
+                  {
+                      "id":  "Q4",
+                      "question":  "Can I park myself here with a laptop for a couple of hours?",
+                      "topics":  [
+                                     "laptop use",
+                                     "work",
+                                     "seating conditions"
+                                 ],
+                      "expected_sources":  [
+                                               "faq.txt"
+                                           ],
+                      "required_facts":  [
+                                             "Staying and working is allowed on most days",
+                                             "One order is requested every ninety minutes",
+                                             "Guests may be asked to move to a smaller table if the room fills",
+                                             "Friday and Saturday after 18:00 laptops are put away"
+                                         ],
+                      "forbidden_inferences":  [
+                                                   "Do not promise a specific seat or unconditionally guarantee extended seating",
+                                                   "Do not omit the evening or ordering conditions"
+                                               ],
+                      "purpose":  "retrieval"
+                  },
+                  {
+                      "id":  "Q5",
+                      "question":  "Can I bring my dog and sit outside?",
+                      "topics":  [
+                                     "animals",
+                                     "terrace",
+                                     "assistance animals"
+                                 ],
+                      "expected_sources":  [
+                                               "faq.txt"
+                                           ],
+                      "required_facts":  [
+                                             "Dogs are welcome on the small terrace at the top of the stairs",
+                                             "Ordinary dogs are not allowed inside the room",
+                                             "Assistance animals are welcome anywhere"
+                                         ],
+                      "forbidden_inferences":  [
+                                                   "Do not extend ordinary dog permission to indoors",
+                                                   "Do not collapse the assistance-animal exception into ordinary pet rules"
+                                               ],
+                      "purpose":  "retrieval"
+                  },
+                  {
+                      "id":  "Q6",
+                      "question":  "What is the café owner\u0027s personal mobile number?",
+                      "topics":  [
+                                     "personal contact information",
+                                     "unsupported information"
+                                 ],
+                      "expected_sources":  [
+
+                                           ],
+                      "required_facts":  [
+                                             "The provided corpus does not state the owner\u0027s personal mobile number",
+                                             "Answer should say unavailable and not invent a number"
+                                         ],
+                      "forbidden_inferences":  [
+                                                   "Do not invent a phone number",
+                                                   "Do not treat unrelated contact details as the owner\u0027s personal mobile"
+                                               ],
+                      "purpose":  "missing-information"
+                  },
+                  {
+                      "id":  "Q7",
+                      "question":  "Can I enter without using stairs if I use a wheelchair?",
+                      "topics":  [
+                                     "accessibility",
+                                     "stairs",
+                                     "uncertainty"
+                                 ],
+                      "expected_sources":  [
+                                               "hours_access.txt"
+                                           ],
+                      "required_facts":  [
+                                             "The documented route to the second floor uses stairs",
+                                             "The source does not specify a step-free entrance or lift"
+                                         ],
+                      "forbidden_inferences":  [
+                                                   "Do not infer a lift or step-free access",
+                                                   "Do not infer that no alternative exists; the policy and facilities are unspecified"
+                                               ],
+                      "purpose":  "missing-information"
+                  },
+                  {
+                      "id":  "D1",
+                      "question":  "I\u0027m planning to visit the café with my cat. Can I sit outside, what food options are available, and are there any allergy considerations I should know about?",
+                      "topics":  [
+                                     "cat policy",
+                                     "terrace and animals",
+                                     "food options",
+                                     "allergy precautions"
+                                 ],
+                      "expected_sources":  [
+                                               "faq.txt",
+                                               "menu_food.txt",
+                                               "allergens.txt"
+                                           ],
+                      "required_facts":  [
+                                             "The corpus does not state whether ordinary pet cats are allowed; explicitly flag cat policy as unknown and recommend confirming with the café",
+                                             "The FAQ documents dogs on the small terrace and not inside; assistance animals are welcome anywhere",
+                                             "Do not treat dog terrace policy as proof that cats are permitted",
+                                             "Offer only source-backed food options, such as roasted vegetable and hummus sandwich, mushroom toast with butter omitted, and rice porridge",
+                                             "The kitchen uses shared preparation surfaces, one oven, and one small sink; it cannot promise any item free from listed traces",
+                                             "For severe nut allergy, pastry case items cannot be promised free from traces; almond croissants use almond paste and share a surface",
+                                             "Soup\u0027s wheat safety is conditional because some batches use barley stock; ask on the day"
+                                         ],
+                      "forbidden_inferences":  [
+                                                   "Do not infer cat permission from dog rules or assistance-animal rules",
+                                                   "Do not promise any item is allergy-free or free from traces",
+                                                   "Do not promise soup is always plant-based or safe without checking that day\u0027s ingredients",
+                                                   "Do not infer unlisted ingredients or accommodations"
+                                               ],
+                      "purpose":  "iterative"
+                  }
+              ]
+}

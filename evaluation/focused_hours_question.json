@@ -1,0 +1,6 @@
+{
+  "description": "Supplementary single-fact hours demonstration. Deliberately does not ask last-order arithmetic; original combined-question failures remain recorded and must still be reported. Not a replacement benchmark.",
+  "cases": [
+    {"id":"Q_hours","question":"What time does the cafe close on Sunday?","expected_sources":["hours_access.txt"],"required_facts":["Sunday closing 17:00"]}
+  ]
+}

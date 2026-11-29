@@ -1,0 +1,1374 @@
+{
+  "manifest": {
+    "timestamp": "2026-11-29T13:41:14.379908+00:00",
+    "python": "3.12.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "mcp": "2.0.0",
+      "chromadb": "1.5.9",
+      "ollama": "0.6.2",
+      "sentence-transformers": "5.7.0",
+      "torch": "2.13.0+cpu",
+      "transformers": "5.15.0",
+      "jsonschema": "4.26.0"
+    },
+    "configuration": {
+      "retrieval_mode": "chunked",
+      "documents_path": "C:\\Users\\Hp\\orca\\workspaces\\knowledge-assistant\\wahoo\\data\\documents",
+      "chroma_path": "C:\\Users\\Hp\\orca\\workspaces\\knowledge-assistant\\wahoo\\chroma_db",
+      "ollama_model": "qwen3:1.7b",
+      "embedding_model": "intfloat/multilingual-e5-small"
+    },
+    "upstream_commit": "8d5093bef59ebc7049aef1338f01428a0ecd546e",
+    "source_sha256": {
+      "src\\__init__.py": "5e78a76f7420ad2addf189e64a6cdf4fd05ad90e59166af5017140d06cfda622",
+      "src\\client\\agent.py": "9c1f2e3bccdf8e34daf1d0e7965e7ee29bfcc36a20a2d5d2cb9acd55369c00a2",
+      "src\\client\\main.py": "770c910d3a945a1ed7bb27ec719ada55d8cfa550e0a989d5d26f0b47fe20c828",
+      "src\\client\\runtime.py": "cfbc8646bc99db6f38117278735ed5b21d45e7cf3f4f0b091df0fa5e1e36325f",
+      "src\\client\\__init__.py": "0475e8ec8de8f7b3645136b731da8352623d3977b0a7c25ce9d466ef1a6430b5",
+      "src\\server\\chunking.py": "24042d68ab9be05cd5af4412fe90cd2f539c97ae3da07d4049622393307328e7",
+      "src\\server\\config.py": "ed2860ac543113276c7e2ac8596c836f8f2b279bc3c757e72c3cec21a40d37d8",
+      "src\\server\\embeddings.py": "6023f1b4095387cf6f529807e2a8dcb8631a5d0344eccfc1aefc5c39accf3b56",
+      "src\\server\\indexer.py": "eba061acddc5402c943190deefd07af4d78bf273197f1fbfd51c97734a37732b",
+      "src\\server\\main.py": "da03711439968c00d10d61bb3322a98d44f2272fd85951584c9cea7bcc7723c0",
+      "src\\server\\__init__.py": "86fbc574d53f021264fd6802ce43dd0093a0992fc32b6a40816c7869829e7f14",
+      "steps\\01_chromadb.py": "a7eb71a6da38559e30c1aa4b728620547a1617a60694e1a8f1d2429f0421c9e3",
+      "steps\\02_mcp_raw.py": "65364ac753dc869b2606f8e288a3faa067b6232ddf989dc3682e723352a3277a",
+      "steps\\03_mcp_sdk.py": "f410a0b8b1ecbeeab35515845c2b3225e34fedb04fb2834c4399f8891eec8d92",
+      "steps\\04_rag.py": "f301476495259359786f3ea001d03f367b1562d24d789401d8e9f1f27402942a",
+      "steps\\05_react.py": "52286cb508db1bdae406cd34cda0aa4e14ed29d0e2e10a915a4dadb0ad938f63",
+      "data\\documents\\allergens.txt": "69ce77d7d973b065fa5b11d30fa0fdb07725a5daaef83d09d8256f97ef9196bd",
+      "data\\documents\\faq.txt": "f404820c20d37bb18b3bb5eaf7776e4111d697c4f0e8662255efc7c9fe49d232",
+      "data\\documents\\hours_access.txt": "35ee92daad67a03b6c684ba28a0508e0ffb9d3e6cb4848bf75bb5b66ead5e58d",
+      "data\\documents\\menu_drinks.txt": "8f2f0cd6f48d235a2ebb10f9a6c5539eb25ad6ab60ff8b4fbb200ac39865c2ab",
+      "data\\documents\\menu_food.txt": "12e7ab3a7861807aa261107ceca8cecd3a6b431b606fab420a7b04d0acb292bd",
+      "data\\documents\\staff_handbook.txt": "f09565b8c7b6850f17210f5c21cf0287f06060aae39ad5c57650994a805a27b1",
+      "data\\documents\\story.txt": "26a05c81555e89db469f88af03ee7f719c811d2c93497ff045a30cd374691c97",
+      "uv.lock": "477417ac29a04f9f7c9270e3bd7ecc82c050f6aa55261a0301a5546292426936",
+      "pyproject.toml": "f4d9d647a26840189bf49f0b5f352ada8b7e73ad86822b97b7fe6a78d9630ca6"
+    },
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "worktree_head": "7cf98f8589b8489f8bb303d6ba38d7c97faa45d8",
+    "ollama_version": {
+      "error": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+    },
+    "ollama_tags": {
+      "error": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+    }
+  },
+  "collections": {
+    "baseline": {
+      "hnsw": {
+        "space": "cosine",
+        "ef_construction": 100,
+        "ef_search": 100,
+        "max_neighbors": 16,
+        "resize_factor": 1.2,
+        "sync_threshold": 1000
+      },
+      "spann": null,
+      "embedding_function": {
+        "name": "sentence_transformer",
+        "configuration": {
+          "model_name": "intfloat/multilingual-e5-small",
+          "device": "cpu",
+          "normalize_embeddings": false,
+          "kwargs": {}
+        }
+      }
+    },
+    "chunked": {
+      "hnsw": {
+        "space": "cosine",
+        "ef_construction": 100,
+        "ef_search": 100,
+        "max_neighbors": 16,
+        "resize_factor": 1.2,
+        "sync_threshold": 1000
+      },
+      "spann": null,
+      "embedding_function": {
+        "name": "sentence_transformer",
+        "configuration": {
+          "model_name": "intfloat/multilingual-e5-small",
+          "device": "cpu",
+          "normalize_embeddings": false,
+          "kwargs": {}
+        }
+      }
+    }
+  },
+  "method": "Same query, embedding and K=3 comparison; baseline K=5 separately retained. Human fact relevance required.",
+  "records": [
+    {
+      "id": "Q1",
+      "question": "What time do you close on Sunday, and when is the last order?",
+      "mode": "baseline",
+      "k": 5,
+      "hits": [
+        {
+          "id": "menu_food.txt",
+          "text": "The Wandering Kettle - Food Menu\n\nALL DAY PLATES\n\nSoft scrambled eggs on sourdough - $6.20\nMushroom toast with thyme - $6.60\nSoup of the day with bread - $5.40\nRice porridge with pickled plum - $5.00\n\nThe soup changes daily and is written on the small slate by the register. On\nMondays it is almost always root vegetable. The kitchen stops taking plate\norders thirty minutes before closing, so arrive earlier if you are hungry.\n\nSANDWICHES\n\nHam and comte on baguette - $5.80\nRoasted vegetable and hummus - $5.60\nEgg salad on milk bread - $4.90\nTuna and cucumber - $5.40\n\nSandwiches are made to order and take about eight minutes. If you are in a\nhurry, tell the person at the register and they will suggest something from\nthe pastry case instead.\n\nPASTRY CASE\n\nCroissant - $2.50\nAlmond croissant - $3.20\nCinnamon roll - $3.10\nLemon poppy seed cake - $2.90\nBanana bread - $2.80\n\nPastries are delivered at seven in the morning from a bakery two streets away.\nWhatever is left after four in the afternoon is sold at half price. Almond\ncroissants usually disappear before noon on weekends.\n\nThe banana bread is the only item we bake ourselves, using fruit that has gone\ntoo soft to serve any other way.\n",
+          "metadata": {
+            "source": "menu_food.txt"
+          },
+          "distance": 0.1606883406639099
+        },
+        {
+          "id": "hours_access.txt",
+          "text": "The Wandering Kettle - Hours and Directions\n\nWHEN WE ARE OPEN\n\nMonday: 8:00 to 18:00\nTuesday: 8:00 to 18:00\nWednesday: closed\nThursday: 8:00 to 20:00\nFriday: 8:00 to 22:00\nSaturday: 9:00 to 22:00\nSunday: 9:00 to 17:00\n\nWe are closed every Wednesday because that is when the roasting happens and\nthe whole ground floor smells of smoke. We also close for the first week of\nJanuary and for three days in mid August.\n\nThe last order is taken fifteen minutes before we lock the door.\n\nWHERE WE ARE\n\n3-14-2 Kitasawa, second floor, above the bicycle repair shop. There is no\nsign at street level, only a green door with a small kettle painted on it.\nTake the stairs on the left of the shop entrance.\n\nGETTING HERE\n\nThe nearest station is Kitasawa on the Inokashira line, about six minutes on\nfoot. Leave by the south exit, walk toward the river, and turn right at the\nsecond traffic light.\n\nFrom Shibuya it is roughly fifteen minutes by train and then the walk above.\n\nPARKING AND BICYCLES\n\nWe have no car park. The coin lot behind the post office charges $2.00 per\nhour and is the closest option.\n\nBicycles can be left in the rack beside the green door. There is room for\nabout eight. On weekend afternoons it fills up, and the police do ticket\nbicycles left on the pavement itself.\n",
+          "metadata": {
+            "source": "hours_access.txt"
+          },
+          "distance": 0.1794801950454712
+        },
+        {
+          "id": "menu_drinks.txt",
+          "text": "The Wandering Kettle - Drink Menu\n\nESPRESSO BAR\n\nEspresso - $2.80\nAmericano - $3.20\nFlat White - $4.00\nCafe Latte - $4.20\nMocha - $4.60\n\nEvery espresso drink is pulled from our house blend, \"Harbour Fog\". We roast\nit downstairs every Tuesday morning, so Wednesday is usually the best day to\ntaste it. Espresso drinks arrive steaming in a heavy ceramic cup that keeps\nits temperature for a good twenty minutes. Ask for it over ice and we will\npour the same shot over a tall glass of cubes instead.\n\nBREWED COFFEE\n\nPour-over, single origin, rotates weekly - $4.40\nCold brew, steeped eighteen hours - $4.00\nRefill of the day's brewed coffee - $1.00\n\nThe single origin changes every Monday. In winter we lean toward Guatemalan\nbeans with a heavier body; in summer we pour something brighter from Ethiopia.\nAsk the barista what is open right now and they will offer you a small taste\nbefore you commit to a cup.\n\nTEA AND OTHER THINGS\n\nAssam with steamed milk - $3.60\nGenmaicha - $3.40\nChamomile with honey - $3.50\nThick drinking chocolate - $4.80\nYuzu soda - $3.90\n\nThe drinking chocolate is our most requested item once the temperature drops\nbelow ten degrees. It is closer to melted chocolate than to cocoa, and we\nserve it in a small cup because most people cannot finish a large one.\n\nChamomile and genmaicha are both caffeine free, which makes them the usual\nchoice for our late evening regulars.\n",
+          "metadata": {
+            "source": "menu_drinks.txt"
+          },
+          "distance": 0.18520408868789673
+        },
+        {
+          "id": "staff_handbook.txt",
+          "text": "The Wandering Kettle - Notes for Staff\n\nOPENING\n\nArrive forty minutes before the door opens. Switch on the espresso machine\nfirst, because it needs half an hour to come up to pressure. While it heats:\ngrind a first dose and throw it away, wipe down the window bench, fill the\nwater jug, put the slate outside, and count the float in the register. The\nfloat is $300 in mixed coins and notes.\n\nCheck the grinder setting with a test shot. Aim for thirty grams out of\neighteen grams in, in about twenty eight seconds. Humidity moves this around\nmore than anything else, so expect to adjust on rainy mornings.\n\nCLOSING\n\nLast order is fifteen minutes before the posted closing time. After the final\ncustomer leaves: backflush the machine, empty and rinse the drip tray, run the\ngrinder empty, wipe the steam wands, take the cash to the safe upstairs, and\nput the milk that will not survive until tomorrow into the staff fridge.\n\nTurn the water heater off at the wall. It has been left on twice and it is\nexpensive.\n\nSHIFTS\n\nTwo people on the floor at all times, three on Friday and Saturday evenings.\nSwap shifts freely, but write the swap on the paper calendar in the back room\nso that nobody has to guess.\n\nBreaks are thirty minutes for a shift over five hours, taken upstairs and not\nbehind the counter.\n\nWHAT TO WEAR\n\nWhatever you like, with an apron over it. Closed shoes, because we drop things.\nLong hair tied back when you are in the kitchen.\n\nIF SOMETHING BREAKS\n\nThe espresso machine has a service contract; the number is taped inside the\ncupboard door under the sink. Do not attempt to open the boiler. For anything\nelse, tell the owner and she will decide whether it is worth repairing.\n",
+          "metadata": {
+            "source": "staff_handbook.txt"
+          },
+          "distance": 0.18666768074035645
+        },
+        {
+          "id": "faq.txt",
+          "text": "\nThe Wandering Kettle - Questions We Get Asked\n\nCAN I STAY AND WORK?\n\nYes, on most days. We ask for one order every ninety minutes, and we ask you\nto move to a smaller table if the room fills up. On Friday and Saturday after\nsix in the evening we put the laptops away and the room becomes a place for\nconversation instead.\n\nIS THERE WIRELESS INTERNET?\n\nYes. The network is called kettle-guest and the password is printed on the\nback of the paper coaster under your cup. It changes every month.\n\nPOWER OUTLETS\n\nThere are six sockets along the window bench and two more beside the shelf of\nsecondhand books. The four small tables in the middle of the room have none,\nwhich is deliberate.\n\nDO YOU TAKE RESERVATIONS?\n\nNot for one or two people. For groups of five or more, send a message the day\nbefore and we will hold the long table by the window.\n\nPAYMENT\n\nCash, all the usual contactless cards, and the two common QR payment apps.\nWe do not accept cheques or foreign currency. There is no minimum spend for\ncard payment and we do not add a service charge.\n\nANIMALS\n\nDogs are welcome on the small terrace at the top of the stairs, but not\ninside the room itself. There is a water bowl by the terrace door. Assistance\nanimals are welcome anywhere.\n\nCHILDREN\n\nVery welcome. We have two high chairs and a box of wooden blocks under the\nbook shelf. We do not have a changing table.\n\nTAKEAWAY\n\nEverything on the drink menu can go in a paper cup. Bring your own container\nand we take 50 cents off. We stopped offering plastic lids in 2023.\n\nLOST PROPERTY\n\nAnything left behind is kept in a crate behind the counter for one month.\nUmbrellas, mostly.\n",
+          "metadata": {
+            "source": "faq.txt"
+          },
+          "distance": 0.190565288066864
+        }
+      ],
+      "latency_seconds": 16.421272399998998,
+      "context_characters": 7208,
+      "expected_sources": [
+        "hours_access.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 0,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Sunday closing time is 17:00",
+            "supporting_hit_ids": [
+              "hours_access.txt"
+            ]
+          },
+          {
+            "fact": "last order is taken 15 minutes before closing",
+            "supporting_hit_ids": [
+              "hours_access.txt",
+              "staff_handbook.txt"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "hours_access.txt",
+          "staff_handbook.txt"
+        ],
+        "useful_hit_count": 2,
+        "supplementary_useful_hit_ids": [],
+        "useful_hit_precision": 0.4,
+        "required_fact_coverage": 1.0,
+        "notes": ""
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "How much is a flat white, and can I swap to oat milk?",
+      "mode": "baseline",
+      "k": 5,
+      "hits": [
+        {
+          "id": "menu_drinks.txt",
+          "text": "The Wandering Kettle - Drink Menu\n\nESPRESSO BAR\n\nEspresso - $2.80\nAmericano - $3.20\nFlat White - $4.00\nCafe Latte - $4.20\nMocha - $4.60\n\nEvery espresso drink is pulled from our house blend, \"Harbour Fog\". We roast\nit downstairs every Tuesday morning, so Wednesday is usually the best day to\ntaste it. Espresso drinks arrive steaming in a heavy ceramic cup that keeps\nits temperature for a good twenty minutes. Ask for it over ice and we will\npour the same shot over a tall glass of cubes instead.\n\nBREWED COFFEE\n\nPour-over, single origin, rotates weekly - $4.40\nCold brew, steeped eighteen hours - $4.00\nRefill of the day's brewed coffee - $1.00\n\nThe single origin changes every Monday. In winter we lean toward Guatemalan\nbeans with a heavier body; in summer we pour something brighter from Ethiopia.\nAsk the barista what is open right now and they will offer you a small taste\nbefore you commit to a cup.\n\nTEA AND OTHER THINGS\n\nAssam with steamed milk - $3.60\nGenmaicha - $3.40\nChamomile with honey - $3.50\nThick drinking chocolate - $4.80\nYuzu soda - $3.90\n\nThe drinking chocolate is our most requested item once the temperature drops\nbelow ten degrees. It is closer to melted chocolate than to cocoa, and we\nserve it in a small cup because most people cannot finish a large one.\n\nChamomile and genmaicha are both caffeine free, which makes them the usual\nchoice for our late evening regulars.\n",
+          "metadata": {
+            "source": "menu_drinks.txt"
+          },
+          "distance": 0.17922616004943848
+        },
+        {
+          "id": "menu_food.txt",
+          "text": "The Wandering Kettle - Food Menu\n\nALL DAY PLATES\n\nSoft scrambled eggs on sourdough - $6.20\nMushroom toast with thyme - $6.60\nSoup of the day with bread - $5.40\nRice porridge with pickled plum - $5.00\n\nThe soup changes daily and is written on the small slate by the register. On\nMondays it is almost always root vegetable. The kitchen stops taking plate\norders thirty minutes before closing, so arrive earlier if you are hungry.\n\nSANDWICHES\n\nHam and comte on baguette - $5.80\nRoasted vegetable and hummus - $5.60\nEgg salad on milk bread - $4.90\nTuna and cucumber - $5.40\n\nSandwiches are made to order and take about eight minutes. If you are in a\nhurry, tell the person at the register and they will suggest something from\nthe pastry case instead.\n\nPASTRY CASE\n\nCroissant - $2.50\nAlmond croissant - $3.20\nCinnamon roll - $3.10\nLemon poppy seed cake - $2.90\nBanana bread - $2.80\n\nPastries are delivered at seven in the morning from a bakery two streets away.\nWhatever is left after four in the afternoon is sold at half price. Almond\ncroissants usually disappear before noon on weekends.\n\nThe banana bread is the only item we bake ourselves, using fruit that has gone\ntoo soft to serve any other way.\n",
+          "metadata": {
+            "source": "menu_food.txt"
+          },
+          "distance": 0.1792367696762085
+        },
+        {
+          "id": "staff_handbook.txt",
+          "text": "The Wandering Kettle - Notes for Staff\n\nOPENING\n\nArrive forty minutes before the door opens. Switch on the espresso machine\nfirst, because it needs half an hour to come up to pressure. While it heats:\ngrind a first dose and throw it away, wipe down the window bench, fill the\nwater jug, put the slate outside, and count the float in the register. The\nfloat is $300 in mixed coins and notes.\n\nCheck the grinder setting with a test shot. Aim for thirty grams out of\neighteen grams in, in about twenty eight seconds. Humidity moves this around\nmore than anything else, so expect to adjust on rainy mornings.\n\nCLOSING\n\nLast order is fifteen minutes before the posted closing time. After the final\ncustomer leaves: backflush the machine, empty and rinse the drip tray, run the\ngrinder empty, wipe the steam wands, take the cash to the safe upstairs, and\nput the milk that will not survive until tomorrow into the staff fridge.\n\nTurn the water heater off at the wall. It has been left on twice and it is\nexpensive.\n\nSHIFTS\n\nTwo people on the floor at all times, three on Friday and Saturday evenings.\nSwap shifts freely, but write the swap on the paper calendar in the back room\nso that nobody has to guess.\n\nBreaks are thirty minutes for a shift over five hours, taken upstairs and not\nbehind the counter.\n\nWHAT TO WEAR\n\nWhatever you like, with an apron over it. Closed shoes, because we drop things.\nLong hair tied back when you are in the kitchen.\n\nIF SOMETHING BREAKS\n\nThe espresso machine has a service contract; the number is taped inside the\ncupboard door under the sink. Do not attempt to open the boiler. For anything\nelse, tell the owner and she will decide whether it is worth repairing.\n",
+          "metadata": {
+            "source": "staff_handbook.txt"
+          },
+          "distance": 0.18741172552108765
+        },
+        {
+          "id": "allergens.txt",
+          "text": "The Wandering Kettle - Ingredients and Dietary Notes\n\nPLEASE TELL US\n\nTell the person at the register before you order. The kitchen is small and we\nwould rather adjust a dish than apologise for one.\n\nWITHOUT MILK\n\nOat milk and soy milk are both available at no extra charge, and every\nespresso drink can be made with either. The thick drinking chocolate is made\nwith dairy and cannot be changed, because the recipe depends on it.\n\nThe banana bread and the lemon poppy seed cake both contain butter. The\nroasted vegetable sandwich and the rice porridge contain no dairy at all.\n\nWITHOUT WHEAT\n\nWe have no gluten free bread. The rice porridge and the soup of the day are\nusually safe, but the soup sometimes uses a stock that contains barley, so ask\non the day. Pastries all contain wheat.\n\nNUTS\n\nAlmond croissants are made with almond paste and are handled on the same\nsurface as the other pastries. If a nut allergy is severe, we cannot promise\nthat any item from the pastry case is free of traces.\n\nWe do not use peanuts anywhere in the kitchen.\n\nWITHOUT ANIMAL PRODUCTS\n\nFully plant based at the moment: the roasted vegetable and hummus sandwich,\nthe mushroom toast if we leave off the butter, the rice porridge, and the\nyuzu soda. Most days the soup is as well, but not always.\n\nEGGS\n\nEgg salad and the scrambled eggs are the obvious ones. The croissant and the\ncinnamon roll are brushed with egg wash before baking.\n\nA NOTE ON THE KITCHEN\n\nOne preparation surface, one oven, one small sink. Everything is handled near\neverything else, so we cannot describe any item as free from traces of the\nthings listed above.\n",
+          "metadata": {
+            "source": "allergens.txt"
+          },
+          "distance": 0.19184350967407227
+        },
+        {
+          "id": "faq.txt",
+          "text": "\nThe Wandering Kettle - Questions We Get Asked\n\nCAN I STAY AND WORK?\n\nYes, on most days. We ask for one order every ninety minutes, and we ask you\nto move to a smaller table if the room fills up. On Friday and Saturday after\nsix in the evening we put the laptops away and the room becomes a place for\nconversation instead.\n\nIS THERE WIRELESS INTERNET?\n\nYes. The network is called kettle-guest and the password is printed on the\nback of the paper coaster under your cup. It changes every month.\n\nPOWER OUTLETS\n\nThere are six sockets along the window bench and two more beside the shelf of\nsecondhand books. The four small tables in the middle of the room have none,\nwhich is deliberate.\n\nDO YOU TAKE RESERVATIONS?\n\nNot for one or two people. For groups of five or more, send a message the day\nbefore and we will hold the long table by the window.\n\nPAYMENT\n\nCash, all the usual contactless cards, and the two common QR payment apps.\nWe do not accept cheques or foreign currency. There is no minimum spend for\ncard payment and we do not add a service charge.\n\nANIMALS\n\nDogs are welcome on the small terrace at the top of the stairs, but not\ninside the room itself. There is a water bowl by the terrace door. Assistance\nanimals are welcome anywhere.\n\nCHILDREN\n\nVery welcome. We have two high chairs and a box of wooden blocks under the\nbook shelf. We do not have a changing table.\n\nTAKEAWAY\n\nEverything on the drink menu can go in a paper cup. Bring your own container\nand we take 50 cents off. We stopped offering plastic lids in 2023.\n\nLOST PROPERTY\n\nAnything left behind is kept in a crate behind the counter for one month.\nUmbrellas, mostly.\n",
+          "metadata": {
+            "source": "faq.txt"
+          },
+          "distance": 0.19654697179794312
+        }
+      ],
+      "latency_seconds": 0.03274560000136262,
+      "context_characters": 7549,
+      "expected_sources": [
+        "menu_drinks.txt",
+        "allergens.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 0,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Flat white costs $4.00",
+            "supporting_hit_ids": [
+              "menu_drinks.txt"
+            ]
+          },
+          {
+            "fact": "Oat milk is available at no extra charge",
+            "supporting_hit_ids": [
+              "allergens.txt"
+            ]
+          },
+          {
+            "fact": "Every espresso drink can be made with oat or soy milk",
+            "supporting_hit_ids": [
+              "allergens.txt"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "allergens.txt",
+          "menu_drinks.txt"
+        ],
+        "useful_hit_count": 2,
+        "supplementary_useful_hit_ids": [],
+        "useful_hit_precision": 0.4,
+        "required_fact_coverage": 1.0,
+        "notes": ""
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "Which food options are plant-based, and are there conditions?",
+      "mode": "baseline",
+      "k": 5,
+      "hits": [
+        {
+          "id": "allergens.txt",
+          "text": "The Wandering Kettle - Ingredients and Dietary Notes\n\nPLEASE TELL US\n\nTell the person at the register before you order. The kitchen is small and we\nwould rather adjust a dish than apologise for one.\n\nWITHOUT MILK\n\nOat milk and soy milk are both available at no extra charge, and every\nespresso drink can be made with either. The thick drinking chocolate is made\nwith dairy and cannot be changed, because the recipe depends on it.\n\nThe banana bread and the lemon poppy seed cake both contain butter. The\nroasted vegetable sandwich and the rice porridge contain no dairy at all.\n\nWITHOUT WHEAT\n\nWe have no gluten free bread. The rice porridge and the soup of the day are\nusually safe, but the soup sometimes uses a stock that contains barley, so ask\non the day. Pastries all contain wheat.\n\nNUTS\n\nAlmond croissants are made with almond paste and are handled on the same\nsurface as the other pastries. If a nut allergy is severe, we cannot promise\nthat any item from the pastry case is free of traces.\n\nWe do not use peanuts anywhere in the kitchen.\n\nWITHOUT ANIMAL PRODUCTS\n\nFully plant based at the moment: the roasted vegetable and hummus sandwich,\nthe mushroom toast if we leave off the butter, the rice porridge, and the\nyuzu soda. Most days the soup is as well, but not always.\n\nEGGS\n\nEgg salad and the scrambled eggs are the obvious ones. The croissant and the\ncinnamon roll are brushed with egg wash before baking.\n\nA NOTE ON THE KITCHEN\n\nOne preparation surface, one oven, one small sink. Everything is handled near\neverything else, so we cannot describe any item as free from traces of the\nthings listed above.\n",
+          "metadata": {
+            "source": "allergens.txt"
+          },
+          "distance": 0.18330132961273193
+        },
+        {
+          "id": "menu_food.txt",
+          "text": "The Wandering Kettle - Food Menu\n\nALL DAY PLATES\n\nSoft scrambled eggs on sourdough - $6.20\nMushroom toast with thyme - $6.60\nSoup of the day with bread - $5.40\nRice porridge with pickled plum - $5.00\n\nThe soup changes daily and is written on the small slate by the register. On\nMondays it is almost always root vegetable. The kitchen stops taking plate\norders thirty minutes before closing, so arrive earlier if you are hungry.\n\nSANDWICHES\n\nHam and comte on baguette - $5.80\nRoasted vegetable and hummus - $5.60\nEgg salad on milk bread - $4.90\nTuna and cucumber - $5.40\n\nSandwiches are made to order and take about eight minutes. If you are in a\nhurry, tell the person at the register and they will suggest something from\nthe pastry case instead.\n\nPASTRY CASE\n\nCroissant - $2.50\nAlmond croissant - $3.20\nCinnamon roll - $3.10\nLemon poppy seed cake - $2.90\nBanana bread - $2.80\n\nPastries are delivered at seven in the morning from a bakery two streets away.\nWhatever is left after four in the afternoon is sold at half price. Almond\ncroissants usually disappear before noon on weekends.\n\nThe banana bread is the only item we bake ourselves, using fruit that has gone\ntoo soft to serve any other way.\n",
+          "metadata": {
+            "source": "menu_food.txt"
+          },
+          "distance": 0.18716275691986084
+        },
+        {
+          "id": "menu_drinks.txt",
+          "text": "The Wandering Kettle - Drink Menu\n\nESPRESSO BAR\n\nEspresso - $2.80\nAmericano - $3.20\nFlat White - $4.00\nCafe Latte - $4.20\nMocha - $4.60\n\nEvery espresso drink is pulled from our house blend, \"Harbour Fog\". We roast\nit downstairs every Tuesday morning, so Wednesday is usually the best day to\ntaste it. Espresso drinks arrive steaming in a heavy ceramic cup that keeps\nits temperature for a good twenty minutes. Ask for it over ice and we will\npour the same shot over a tall glass of cubes instead.\n\nBREWED COFFEE\n\nPour-over, single origin, rotates weekly - $4.40\nCold brew, steeped eighteen hours - $4.00\nRefill of the day's brewed coffee - $1.00\n\nThe single origin changes every Monday. In winter we lean toward Guatemalan\nbeans with a heavier body; in summer we pour something brighter from Ethiopia.\nAsk the barista what is open right now and they will offer you a small taste\nbefore you commit to a cup.\n\nTEA AND OTHER THINGS\n\nAssam with steamed milk - $3.60\nGenmaicha - $3.40\nChamomile with honey - $3.50\nThick drinking chocolate - $4.80\nYuzu soda - $3.90\n\nThe drinking chocolate is our most requested item once the temperature drops\nbelow ten degrees. It is closer to melted chocolate than to cocoa, and we\nserve it in a small cup because most people cannot finish a large one.\n\nChamomile and genmaicha are both caffeine free, which makes them the usual\nchoice for our late evening regulars.\n",
+          "metadata": {
+            "source": "menu_drinks.txt"
+          },
+          "distance": 0.21196210384368896
+        },
+        {
+          "id": "faq.txt",
+          "text": "\nThe Wandering Kettle - Questions We Get Asked\n\nCAN I STAY AND WORK?\n\nYes, on most days. We ask for one order every ninety minutes, and we ask you\nto move to a smaller table if the room fills up. On Friday and Saturday after\nsix in the evening we put the laptops away and the room becomes a place for\nconversation instead.\n\nIS THERE WIRELESS INTERNET?\n\nYes. The network is called kettle-guest and the password is printed on the\nback of the paper coaster under your cup. It changes every month.\n\nPOWER OUTLETS\n\nThere are six sockets along the window bench and two more beside the shelf of\nsecondhand books. The four small tables in the middle of the room have none,\nwhich is deliberate.\n\nDO YOU TAKE RESERVATIONS?\n\nNot for one or two people. For groups of five or more, send a message the day\nbefore and we will hold the long table by the window.\n\nPAYMENT\n\nCash, all the usual contactless cards, and the two common QR payment apps.\nWe do not accept cheques or foreign currency. There is no minimum spend for\ncard payment and we do not add a service charge.\n\nANIMALS\n\nDogs are welcome on the small terrace at the top of the stairs, but not\ninside the room itself. There is a water bowl by the terrace door. Assistance\nanimals are welcome anywhere.\n\nCHILDREN\n\nVery welcome. We have two high chairs and a box of wooden blocks under the\nbook shelf. We do not have a changing table.\n\nTAKEAWAY\n\nEverything on the drink menu can go in a paper cup. Bring your own container\nand we take 50 cents off. We stopped offering plastic lids in 2023.\n\nLOST PROPERTY\n\nAnything left behind is kept in a crate behind the counter for one month.\nUmbrellas, mostly.\n",
+          "metadata": {
+            "source": "faq.txt"
+          },
+          "distance": 0.2177322506904602
+        },
+        {
+          "id": "story.txt",
+          "text": "The Wandering Kettle - How This Place Started\n\nTHE OWNER\n\nMira Halloran opened the room above the bicycle shop in the spring of 2016.\nShe had spent eleven years as a structural engineer and left after a project\nshe had worked on for three years was cancelled in a single afternoon. She\nwanted, in her own words, work where the result of the day was visible by the\nend of the day.\n\nShe had never worked in a cafe before. The first six months were, by her own\naccount, mostly mistakes.\n\nTHE NAME\n\nThe kettle came from her grandmother's house in Cork and had already moved\nbetween four addresses before it arrived here. It does not work and has never\nbeen used to make anything. It sits on the shelf above the till, dented on one\nside, and it gave the place its name.\n\nTHE ROASTING\n\nThe small drum roaster in the basement was bought secondhand in 2018 from a\ncompany that was closing. Before that we bought beans already roasted from a\nsupplier in Yokohama.\n\nRoasting our own changed the economics more than it changed the flavour. It\nalso meant closing one day a week, which nobody expected to be the hardest\npart of the decision.\n\nThe house blend is named after the fog that comes up from the river in\nNovember.\n\nTHE NEIGHBOURHOOD\n\nThe bicycle shop downstairs has been there since 1978 and its owner, Mr Endo,\nholds the spare key. The bakery two streets away opened the year after we did\nand has supplied our pastries from the beginning.\n\nWe are not trying to grow. There has been one location for nine years and\nthere are no plans for a second.\n",
+          "metadata": {
+            "source": "story.txt"
+          },
+          "distance": 0.22371768951416016
+        }
+      ],
+      "latency_seconds": 0.027556100001675077,
+      "context_characters": 7401,
+      "expected_sources": [
+        "menu_food.txt",
+        "allergens.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 0,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Roasted vegetable and hummus sandwich is fully plant based",
+            "supporting_hit_ids": [
+              "allergens.txt"
+            ]
+          },
+          {
+            "fact": "Mushroom toast is plant based if butter is left off",
+            "supporting_hit_ids": [
+              "allergens.txt"
+            ]
+          },
+          {
+            "fact": "Rice porridge is fully plant based",
+            "supporting_hit_ids": [
+              "allergens.txt"
+            ]
+          },
+          {
+            "fact": "Soup is plant based most days but not always",
+            "supporting_hit_ids": [
+              "allergens.txt"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "allergens.txt",
+          "menu_food.txt"
+        ],
+        "useful_hit_count": 2,
+        "supplementary_useful_hit_ids": [
+          "menu_food.txt"
+        ],
+        "useful_hit_precision": 0.4,
+        "required_fact_coverage": 1.0,
+        "notes": "Q3's WITHOUT MILK chunk is not proof of plant-based status. The food-menu hit usefully establishes daily soup variation, an additional condition beyond the four scored facts."
+      }
+    },
+    {
+      "id": "Q4",
+      "question": "Can I park myself here with a laptop for a couple of hours?",
+      "mode": "baseline",
+      "k": 5,
+      "hits": [
+        {
+          "id": "hours_access.txt",
+          "text": "The Wandering Kettle - Hours and Directions\n\nWHEN WE ARE OPEN\n\nMonday: 8:00 to 18:00\nTuesday: 8:00 to 18:00\nWednesday: closed\nThursday: 8:00 to 20:00\nFriday: 8:00 to 22:00\nSaturday: 9:00 to 22:00\nSunday: 9:00 to 17:00\n\nWe are closed every Wednesday because that is when the roasting happens and\nthe whole ground floor smells of smoke. We also close for the first week of\nJanuary and for three days in mid August.\n\nThe last order is taken fifteen minutes before we lock the door.\n\nWHERE WE ARE\n\n3-14-2 Kitasawa, second floor, above the bicycle repair shop. There is no\nsign at street level, only a green door with a small kettle painted on it.\nTake the stairs on the left of the shop entrance.\n\nGETTING HERE\n\nThe nearest station is Kitasawa on the Inokashira line, about six minutes on\nfoot. Leave by the south exit, walk toward the river, and turn right at the\nsecond traffic light.\n\nFrom Shibuya it is roughly fifteen minutes by train and then the walk above.\n\nPARKING AND BICYCLES\n\nWe have no car park. The coin lot behind the post office charges $2.00 per\nhour and is the closest option.\n\nBicycles can be left in the rack beside the green door. There is room for\nabout eight. On weekend afternoons it fills up, and the police do ticket\nbicycles left on the pavement itself.\n",
+          "metadata": {
+            "source": "hours_access.txt"
+          },
+          "distance": 0.1935715675354004
+        },
+        {
+          "id": "faq.txt",
+          "text": "\nThe Wandering Kettle - Questions We Get Asked\n\nCAN I STAY AND WORK?\n\nYes, on most days. We ask for one order every ninety minutes, and we ask you\nto move to a smaller table if the room fills up. On Friday and Saturday after\nsix in the evening we put the laptops away and the room becomes a place for\nconversation instead.\n\nIS THERE WIRELESS INTERNET?\n\nYes. The network is called kettle-guest and the password is printed on the\nback of the paper coaster under your cup. It changes every month.\n\nPOWER OUTLETS\n\nThere are six sockets along the window bench and two more beside the shelf of\nsecondhand books. The four small tables in the middle of the room have none,\nwhich is deliberate.\n\nDO YOU TAKE RESERVATIONS?\n\nNot for one or two people. For groups of five or more, send a message the day\nbefore and we will hold the long table by the window.\n\nPAYMENT\n\nCash, all the usual contactless cards, and the two common QR payment apps.\nWe do not accept cheques or foreign currency. There is no minimum spend for\ncard payment and we do not add a service charge.\n\nANIMALS\n\nDogs are welcome on the small terrace at the top of the stairs, but not\ninside the room itself. There is a water bowl by the terrace door. Assistance\nanimals are welcome anywhere.\n\nCHILDREN\n\nVery welcome. We have two high chairs and a box of wooden blocks under the\nbook shelf. We do not have a changing table.\n\nTAKEAWAY\n\nEverything on the drink menu can go in a paper cup. Bring your own container\nand we take 50 cents off. We stopped offering plastic lids in 2023.\n\nLOST PROPERTY\n\nAnything left behind is kept in a crate behind the counter for one month.\nUmbrellas, mostly.\n",
+          "metadata": {
+            "source": "faq.txt"
+          },
+          "distance": 0.20452511310577393
+        },
+        {
+          "id": "menu_food.txt",
+          "text": "The Wandering Kettle - Food Menu\n\nALL DAY PLATES\n\nSoft scrambled eggs on sourdough - $6.20\nMushroom toast with thyme - $6.60\nSoup of the day with bread - $5.40\nRice porridge with pickled plum - $5.00\n\nThe soup changes daily and is written on the small slate by the register. On\nMondays it is almost always root vegetable. The kitchen stops taking plate\norders thirty minutes before closing, so arrive earlier if you are hungry.\n\nSANDWICHES\n\nHam and comte on baguette - $5.80\nRoasted vegetable and hummus - $5.60\nEgg salad on milk bread - $4.90\nTuna and cucumber - $5.40\n\nSandwiches are made to order and take about eight minutes. If you are in a\nhurry, tell the person at the register and they will suggest something from\nthe pastry case instead.\n\nPASTRY CASE\n\nCroissant - $2.50\nAlmond croissant - $3.20\nCinnamon roll - $3.10\nLemon poppy seed cake - $2.90\nBanana bread - $2.80\n\nPastries are delivered at seven in the morning from a bakery two streets away.\nWhatever is left after four in the afternoon is sold at half price. Almond\ncroissants usually disappear before noon on weekends.\n\nThe banana bread is the only item we bake ourselves, using fruit that has gone\ntoo soft to serve any other way.\n",
+          "metadata": {
+            "source": "menu_food.txt"
+          },
+          "distance": 0.21483296155929565
+        },
+        {
+          "id": "menu_drinks.txt",
+          "text": "The Wandering Kettle - Drink Menu\n\nESPRESSO BAR\n\nEspresso - $2.80\nAmericano - $3.20\nFlat White - $4.00\nCafe Latte - $4.20\nMocha - $4.60\n\nEvery espresso drink is pulled from our house blend, \"Harbour Fog\". We roast\nit downstairs every Tuesday morning, so Wednesday is usually the best day to\ntaste it. Espresso drinks arrive steaming in a heavy ceramic cup that keeps\nits temperature for a good twenty minutes. Ask for it over ice and we will\npour the same shot over a tall glass of cubes instead.\n\nBREWED COFFEE\n\nPour-over, single origin, rotates weekly - $4.40\nCold brew, steeped eighteen hours - $4.00\nRefill of the day's brewed coffee - $1.00\n\nThe single origin changes every Monday. In winter we lean toward Guatemalan\nbeans with a heavier body; in summer we pour something brighter from Ethiopia.\nAsk the barista what is open right now and they will offer you a small taste\nbefore you commit to a cup.\n\nTEA AND OTHER THINGS\n\nAssam with steamed milk - $3.60\nGenmaicha - $3.40\nChamomile with honey - $3.50\nThick drinking chocolate - $4.80\nYuzu soda - $3.90\n\nThe drinking chocolate is our most requested item once the temperature drops\nbelow ten degrees. It is closer to melted chocolate than to cocoa, and we\nserve it in a small cup because most people cannot finish a large one.\n\nChamomile and genmaicha are both caffeine free, which makes them the usual\nchoice for our late evening regulars.\n",
+          "metadata": {
+            "source": "menu_drinks.txt"
+          },
+          "distance": 0.21779298782348633
+        },
+        {
+          "id": "allergens.txt",
+          "text": "The Wandering Kettle - Ingredients and Dietary Notes\n\nPLEASE TELL US\n\nTell the person at the register before you order. The kitchen is small and we\nwould rather adjust a dish than apologise for one.\n\nWITHOUT MILK\n\nOat milk and soy milk are both available at no extra charge, and every\nespresso drink can be made with either. The thick drinking chocolate is made\nwith dairy and cannot be changed, because the recipe depends on it.\n\nThe banana bread and the lemon poppy seed cake both contain butter. The\nroasted vegetable sandwich and the rice porridge contain no dairy at all.\n\nWITHOUT WHEAT\n\nWe have no gluten free bread. The rice porridge and the soup of the day are\nusually safe, but the soup sometimes uses a stock that contains barley, so ask\non the day. Pastries all contain wheat.\n\nNUTS\n\nAlmond croissants are made with almond paste and are handled on the same\nsurface as the other pastries. If a nut allergy is severe, we cannot promise\nthat any item from the pastry case is free of traces.\n\nWe do not use peanuts anywhere in the kitchen.\n\nWITHOUT ANIMAL PRODUCTS\n\nFully plant based at the moment: the roasted vegetable and hummus sandwich,\nthe mushroom toast if we leave off the butter, the rice porridge, and the\nyuzu soda. Most days the soup is as well, but not always.\n\nEGGS\n\nEgg salad and the scrambled eggs are the obvious ones. The croissant and the\ncinnamon roll are brushed with egg wash before baking.\n\nA NOTE ON THE KITCHEN\n\nOne preparation surface, one oven, one small sink. Everything is handled near\neverything else, so we cannot describe any item as free from traces of the\nthings listed above.\n",
+          "metadata": {
+            "source": "allergens.txt"
+          },
+          "distance": 0.2206689715385437
+        }
+      ],
+      "latency_seconds": 0.03213799999866751,
+      "context_characters": 7133,
+      "expected_sources": [
+        "faq.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 0,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Staying and working is allowed on most days",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          },
+          {
+            "fact": "One order is requested every ninety minutes",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          },
+          {
+            "fact": "Guests may be asked to move to a smaller table if the room fills",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          },
+          {
+            "fact": "Friday and Saturday after 18:00 laptops are put away",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "faq.txt"
+        ],
+        "useful_hit_count": 1,
+        "supplementary_useful_hit_ids": [],
+        "useful_hit_precision": 0.2,
+        "required_fact_coverage": 1.0,
+        "notes": ""
+      }
+    },
+    {
+      "id": "Q5",
+      "question": "Can I bring my dog and sit outside?",
+      "mode": "baseline",
+      "k": 5,
+      "hits": [
+        {
+          "id": "faq.txt",
+          "text": "\nThe Wandering Kettle - Questions We Get Asked\n\nCAN I STAY AND WORK?\n\nYes, on most days. We ask for one order every ninety minutes, and we ask you\nto move to a smaller table if the room fills up. On Friday and Saturday after\nsix in the evening we put the laptops away and the room becomes a place for\nconversation instead.\n\nIS THERE WIRELESS INTERNET?\n\nYes. The network is called kettle-guest and the password is printed on the\nback of the paper coaster under your cup. It changes every month.\n\nPOWER OUTLETS\n\nThere are six sockets along the window bench and two more beside the shelf of\nsecondhand books. The four small tables in the middle of the room have none,\nwhich is deliberate.\n\nDO YOU TAKE RESERVATIONS?\n\nNot for one or two people. For groups of five or more, send a message the day\nbefore and we will hold the long table by the window.\n\nPAYMENT\n\nCash, all the usual contactless cards, and the two common QR payment apps.\nWe do not accept cheques or foreign currency. There is no minimum spend for\ncard payment and we do not add a service charge.\n\nANIMALS\n\nDogs are welcome on the small terrace at the top of the stairs, but not\ninside the room itself. There is a water bowl by the terrace door. Assistance\nanimals are welcome anywhere.\n\nCHILDREN\n\nVery welcome. We have two high chairs and a box of wooden blocks under the\nbook shelf. We do not have a changing table.\n\nTAKEAWAY\n\nEverything on the drink menu can go in a paper cup. Bring your own container\nand we take 50 cents off. We stopped offering plastic lids in 2023.\n\nLOST PROPERTY\n\nAnything left behind is kept in a crate behind the counter for one month.\nUmbrellas, mostly.\n",
+          "metadata": {
+            "source": "faq.txt"
+          },
+          "distance": 0.19779443740844727
+        },
+        {
+          "id": "allergens.txt",
+          "text": "The Wandering Kettle - Ingredients and Dietary Notes\n\nPLEASE TELL US\n\nTell the person at the register before you order. The kitchen is small and we\nwould rather adjust a dish than apologise for one.\n\nWITHOUT MILK\n\nOat milk and soy milk are both available at no extra charge, and every\nespresso drink can be made with either. The thick drinking chocolate is made\nwith dairy and cannot be changed, because the recipe depends on it.\n\nThe banana bread and the lemon poppy seed cake both contain butter. The\nroasted vegetable sandwich and the rice porridge contain no dairy at all.\n\nWITHOUT WHEAT\n\nWe have no gluten free bread. The rice porridge and the soup of the day are\nusually safe, but the soup sometimes uses a stock that contains barley, so ask\non the day. Pastries all contain wheat.\n\nNUTS\n\nAlmond croissants are made with almond paste and are handled on the same\nsurface as the other pastries. If a nut allergy is severe, we cannot promise\nthat any item from the pastry case is free of traces.\n\nWe do not use peanuts anywhere in the kitchen.\n\nWITHOUT ANIMAL PRODUCTS\n\nFully plant based at the moment: the roasted vegetable and hummus sandwich,\nthe mushroom toast if we leave off the butter, the rice porridge, and the\nyuzu soda. Most days the soup is as well, but not always.\n\nEGGS\n\nEgg salad and the scrambled eggs are the obvious ones. The croissant and the\ncinnamon roll are brushed with egg wash before baking.\n\nA NOTE ON THE KITCHEN\n\nOne preparation surface, one oven, one small sink. Everything is handled near\neverything else, so we cannot describe any item as free from traces of the\nthings listed above.\n",
+          "metadata": {
+            "source": "allergens.txt"
+          },
+          "distance": 0.22511184215545654
+        },
+        {
+          "id": "hours_access.txt",
+          "text": "The Wandering Kettle - Hours and Directions\n\nWHEN WE ARE OPEN\n\nMonday: 8:00 to 18:00\nTuesday: 8:00 to 18:00\nWednesday: closed\nThursday: 8:00 to 20:00\nFriday: 8:00 to 22:00\nSaturday: 9:00 to 22:00\nSunday: 9:00 to 17:00\n\nWe are closed every Wednesday because that is when the roasting happens and\nthe whole ground floor smells of smoke. We also close for the first week of\nJanuary and for three days in mid August.\n\nThe last order is taken fifteen minutes before we lock the door.\n\nWHERE WE ARE\n\n3-14-2 Kitasawa, second floor, above the bicycle repair shop. There is no\nsign at street level, only a green door with a small kettle painted on it.\nTake the stairs on the left of the shop entrance.\n\nGETTING HERE\n\nThe nearest station is Kitasawa on the Inokashira line, about six minutes on\nfoot. Leave by the south exit, walk toward the river, and turn right at the\nsecond traffic light.\n\nFrom Shibuya it is roughly fifteen minutes by train and then the walk above.\n\nPARKING AND BICYCLES\n\nWe have no car park. The coin lot behind the post office charges $2.00 per\nhour and is the closest option.\n\nBicycles can be left in the rack beside the green door. There is room for\nabout eight. On weekend afternoons it fills up, and the police do ticket\nbicycles left on the pavement itself.\n",
+          "metadata": {
+            "source": "hours_access.txt"
+          },
+          "distance": 0.23372697830200195
+        },
+        {
+          "id": "menu_food.txt",
+          "text": "The Wandering Kettle - Food Menu\n\nALL DAY PLATES\n\nSoft scrambled eggs on sourdough - $6.20\nMushroom toast with thyme - $6.60\nSoup of the day with bread - $5.40\nRice porridge with pickled plum - $5.00\n\nThe soup changes daily and is written on the small slate by the register. On\nMondays it is almost always root vegetable. The kitchen stops taking plate\norders thirty minutes before closing, so arrive earlier if you are hungry.\n\nSANDWICHES\n\nHam and comte on baguette - $5.80\nRoasted vegetable and hummus - $5.60\nEgg salad on milk bread - $4.90\nTuna and cucumber - $5.40\n\nSandwiches are made to order and take about eight minutes. If you are in a\nhurry, tell the person at the register and they will suggest something from\nthe pastry case instead.\n\nPASTRY CASE\n\nCroissant - $2.50\nAlmond croissant - $3.20\nCinnamon roll - $3.10\nLemon poppy seed cake - $2.90\nBanana bread - $2.80\n\nPastries are delivered at seven in the morning from a bakery two streets away.\nWhatever is left after four in the afternoon is sold at half price. Almond\ncroissants usually disappear before noon on weekends.\n\nThe banana bread is the only item we bake ourselves, using fruit that has gone\ntoo soft to serve any other way.\n",
+          "metadata": {
+            "source": "menu_food.txt"
+          },
+          "distance": 0.23477089405059814
+        },
+        {
+          "id": "menu_drinks.txt",
+          "text": "The Wandering Kettle - Drink Menu\n\nESPRESSO BAR\n\nEspresso - $2.80\nAmericano - $3.20\nFlat White - $4.00\nCafe Latte - $4.20\nMocha - $4.60\n\nEvery espresso drink is pulled from our house blend, \"Harbour Fog\". We roast\nit downstairs every Tuesday morning, so Wednesday is usually the best day to\ntaste it. Espresso drinks arrive steaming in a heavy ceramic cup that keeps\nits temperature for a good twenty minutes. Ask for it over ice and we will\npour the same shot over a tall glass of cubes instead.\n\nBREWED COFFEE\n\nPour-over, single origin, rotates weekly - $4.40\nCold brew, steeped eighteen hours - $4.00\nRefill of the day's brewed coffee - $1.00\n\nThe single origin changes every Monday. In winter we lean toward Guatemalan\nbeans with a heavier body; in summer we pour something brighter from Ethiopia.\nAsk the barista what is open right now and they will offer you a small taste\nbefore you commit to a cup.\n\nTEA AND OTHER THINGS\n\nAssam with steamed milk - $3.60\nGenmaicha - $3.40\nChamomile with honey - $3.50\nThick drinking chocolate - $4.80\nYuzu soda - $3.90\n\nThe drinking chocolate is our most requested item once the temperature drops\nbelow ten degrees. It is closer to melted chocolate than to cocoa, and we\nserve it in a small cup because most people cannot finish a large one.\n\nChamomile and genmaicha are both caffeine free, which makes them the usual\nchoice for our late evening regulars.\n",
+          "metadata": {
+            "source": "menu_drinks.txt"
+          },
+          "distance": 0.23711568117141724
+        }
+      ],
+      "latency_seconds": 0.0278145999982371,
+      "context_characters": 7133,
+      "expected_sources": [
+        "faq.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 0,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Dogs are welcome on the small terrace at the top of the stairs",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          },
+          {
+            "fact": "Ordinary dogs are not allowed inside the room",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          },
+          {
+            "fact": "Assistance animals are welcome anywhere",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "faq.txt"
+        ],
+        "useful_hit_count": 1,
+        "supplementary_useful_hit_ids": [],
+        "useful_hit_precision": 0.2,
+        "required_fact_coverage": 1.0,
+        "notes": ""
+      }
+    },
+    {
+      "id": "Q1",
+      "question": "What time do you close on Sunday, and when is the last order?",
+      "mode": "baseline",
+      "k": 3,
+      "hits": [
+        {
+          "id": "menu_food.txt",
+          "text": "The Wandering Kettle - Food Menu\n\nALL DAY PLATES\n\nSoft scrambled eggs on sourdough - $6.20\nMushroom toast with thyme - $6.60\nSoup of the day with bread - $5.40\nRice porridge with pickled plum - $5.00\n\nThe soup changes daily and is written on the small slate by the register. On\nMondays it is almost always root vegetable. The kitchen stops taking plate\norders thirty minutes before closing, so arrive earlier if you are hungry.\n\nSANDWICHES\n\nHam and comte on baguette - $5.80\nRoasted vegetable and hummus - $5.60\nEgg salad on milk bread - $4.90\nTuna and cucumber - $5.40\n\nSandwiches are made to order and take about eight minutes. If you are in a\nhurry, tell the person at the register and they will suggest something from\nthe pastry case instead.\n\nPASTRY CASE\n\nCroissant - $2.50\nAlmond croissant - $3.20\nCinnamon roll - $3.10\nLemon poppy seed cake - $2.90\nBanana bread - $2.80\n\nPastries are delivered at seven in the morning from a bakery two streets away.\nWhatever is left after four in the afternoon is sold at half price. Almond\ncroissants usually disappear before noon on weekends.\n\nThe banana bread is the only item we bake ourselves, using fruit that has gone\ntoo soft to serve any other way.\n",
+          "metadata": {
+            "source": "menu_food.txt"
+          },
+          "distance": 0.1606883406639099
+        },
+        {
+          "id": "hours_access.txt",
+          "text": "The Wandering Kettle - Hours and Directions\n\nWHEN WE ARE OPEN\n\nMonday: 8:00 to 18:00\nTuesday: 8:00 to 18:00\nWednesday: closed\nThursday: 8:00 to 20:00\nFriday: 8:00 to 22:00\nSaturday: 9:00 to 22:00\nSunday: 9:00 to 17:00\n\nWe are closed every Wednesday because that is when the roasting happens and\nthe whole ground floor smells of smoke. We also close for the first week of\nJanuary and for three days in mid August.\n\nThe last order is taken fifteen minutes before we lock the door.\n\nWHERE WE ARE\n\n3-14-2 Kitasawa, second floor, above the bicycle repair shop. There is no\nsign at street level, only a green door with a small kettle painted on it.\nTake the stairs on the left of the shop entrance.\n\nGETTING HERE\n\nThe nearest station is Kitasawa on the Inokashira line, about six minutes on\nfoot. Leave by the south exit, walk toward the river, and turn right at the\nsecond traffic light.\n\nFrom Shibuya it is roughly fifteen minutes by train and then the walk above.\n\nPARKING AND BICYCLES\n\nWe have no car park. The coin lot behind the post office charges $2.00 per\nhour and is the closest option.\n\nBicycles can be left in the rack beside the green door. There is room for\nabout eight. On weekend afternoons it fills up, and the police do ticket\nbicycles left on the pavement itself.\n",
+          "metadata": {
+            "source": "hours_access.txt"
+          },
+          "distance": 0.1794801950454712
+        },
+        {
+          "id": "menu_drinks.txt",
+          "text": "The Wandering Kettle - Drink Menu\n\nESPRESSO BAR\n\nEspresso - $2.80\nAmericano - $3.20\nFlat White - $4.00\nCafe Latte - $4.20\nMocha - $4.60\n\nEvery espresso drink is pulled from our house blend, \"Harbour Fog\". We roast\nit downstairs every Tuesday morning, so Wednesday is usually the best day to\ntaste it. Espresso drinks arrive steaming in a heavy ceramic cup that keeps\nits temperature for a good twenty minutes. Ask for it over ice and we will\npour the same shot over a tall glass of cubes instead.\n\nBREWED COFFEE\n\nPour-over, single origin, rotates weekly - $4.40\nCold brew, steeped eighteen hours - $4.00\nRefill of the day's brewed coffee - $1.00\n\nThe single origin changes every Monday. In winter we lean toward Guatemalan\nbeans with a heavier body; in summer we pour something brighter from Ethiopia.\nAsk the barista what is open right now and they will offer you a small taste\nbefore you commit to a cup.\n\nTEA AND OTHER THINGS\n\nAssam with steamed milk - $3.60\nGenmaicha - $3.40\nChamomile with honey - $3.50\nThick drinking chocolate - $4.80\nYuzu soda - $3.90\n\nThe drinking chocolate is our most requested item once the temperature drops\nbelow ten degrees. It is closer to melted chocolate than to cocoa, and we\nserve it in a small cup because most people cannot finish a large one.\n\nChamomile and genmaicha are both caffeine free, which makes them the usual\nchoice for our late evening regulars.\n",
+          "metadata": {
+            "source": "menu_drinks.txt"
+          },
+          "distance": 0.18520408868789673
+        }
+      ],
+      "latency_seconds": 0.028978999998798827,
+      "context_characters": 3873,
+      "expected_sources": [
+        "hours_access.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 0,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Sunday closing time is 17:00",
+            "supporting_hit_ids": [
+              "hours_access.txt"
+            ]
+          },
+          {
+            "fact": "last order is taken 15 minutes before closing",
+            "supporting_hit_ids": [
+              "hours_access.txt"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "hours_access.txt"
+        ],
+        "useful_hit_count": 1,
+        "supplementary_useful_hit_ids": [],
+        "useful_hit_precision": 0.3333333333333333,
+        "required_fact_coverage": 1.0,
+        "notes": ""
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "How much is a flat white, and can I swap to oat milk?",
+      "mode": "baseline",
+      "k": 3,
+      "hits": [
+        {
+          "id": "menu_drinks.txt",
+          "text": "The Wandering Kettle - Drink Menu\n\nESPRESSO BAR\n\nEspresso - $2.80\nAmericano - $3.20\nFlat White - $4.00\nCafe Latte - $4.20\nMocha - $4.60\n\nEvery espresso drink is pulled from our house blend, \"Harbour Fog\". We roast\nit downstairs every Tuesday morning, so Wednesday is usually the best day to\ntaste it. Espresso drinks arrive steaming in a heavy ceramic cup that keeps\nits temperature for a good twenty minutes. Ask for it over ice and we will\npour the same shot over a tall glass of cubes instead.\n\nBREWED COFFEE\n\nPour-over, single origin, rotates weekly - $4.40\nCold brew, steeped eighteen hours - $4.00\nRefill of the day's brewed coffee - $1.00\n\nThe single origin changes every Monday. In winter we lean toward Guatemalan\nbeans with a heavier body; in summer we pour something brighter from Ethiopia.\nAsk the barista what is open right now and they will offer you a small taste\nbefore you commit to a cup.\n\nTEA AND OTHER THINGS\n\nAssam with steamed milk - $3.60\nGenmaicha - $3.40\nChamomile with honey - $3.50\nThick drinking chocolate - $4.80\nYuzu soda - $3.90\n\nThe drinking chocolate is our most requested item once the temperature drops\nbelow ten degrees. It is closer to melted chocolate than to cocoa, and we\nserve it in a small cup because most people cannot finish a large one.\n\nChamomile and genmaicha are both caffeine free, which makes them the usual\nchoice for our late evening regulars.\n",
+          "metadata": {
+            "source": "menu_drinks.txt"
+          },
+          "distance": 0.17922616004943848
+        },
+        {
+          "id": "menu_food.txt",
+          "text": "The Wandering Kettle - Food Menu\n\nALL DAY PLATES\n\nSoft scrambled eggs on sourdough - $6.20\nMushroom toast with thyme - $6.60\nSoup of the day with bread - $5.40\nRice porridge with pickled plum - $5.00\n\nThe soup changes daily and is written on the small slate by the register. On\nMondays it is almost always root vegetable. The kitchen stops taking plate\norders thirty minutes before closing, so arrive earlier if you are hungry.\n\nSANDWICHES\n\nHam and comte on baguette - $5.80\nRoasted vegetable and hummus - $5.60\nEgg salad on milk bread - $4.90\nTuna and cucumber - $5.40\n\nSandwiches are made to order and take about eight minutes. If you are in a\nhurry, tell the person at the register and they will suggest something from\nthe pastry case instead.\n\nPASTRY CASE\n\nCroissant - $2.50\nAlmond croissant - $3.20\nCinnamon roll - $3.10\nLemon poppy seed cake - $2.90\nBanana bread - $2.80\n\nPastries are delivered at seven in the morning from a bakery two streets away.\nWhatever is left after four in the afternoon is sold at half price. Almond\ncroissants usually disappear before noon on weekends.\n\nThe banana bread is the only item we bake ourselves, using fruit that has gone\ntoo soft to serve any other way.\n",
+          "metadata": {
+            "source": "menu_food.txt"
+          },
+          "distance": 0.1792367696762085
+        },
+        {
+          "id": "staff_handbook.txt",
+          "text": "The Wandering Kettle - Notes for Staff\n\nOPENING\n\nArrive forty minutes before the door opens. Switch on the espresso machine\nfirst, because it needs half an hour to come up to pressure. While it heats:\ngrind a first dose and throw it away, wipe down the window bench, fill the\nwater jug, put the slate outside, and count the float in the register. The\nfloat is $300 in mixed coins and notes.\n\nCheck the grinder setting with a test shot. Aim for thirty grams out of\neighteen grams in, in about twenty eight seconds. Humidity moves this around\nmore than anything else, so expect to adjust on rainy mornings.\n\nCLOSING\n\nLast order is fifteen minutes before the posted closing time. After the final\ncustomer leaves: backflush the machine, empty and rinse the drip tray, run the\ngrinder empty, wipe the steam wands, take the cash to the safe upstairs, and\nput the milk that will not survive until tomorrow into the staff fridge.\n\nTurn the water heater off at the wall. It has been left on twice and it is\nexpensive.\n\nSHIFTS\n\nTwo people on the floor at all times, three on Friday and Saturday evenings.\nSwap shifts freely, but write the swap on the paper calendar in the back room\nso that nobody has to guess.\n\nBreaks are thirty minutes for a shift over five hours, taken upstairs and not\nbehind the counter.\n\nWHAT TO WEAR\n\nWhatever you like, with an apron over it. Closed shoes, because we drop things.\nLong hair tied back when you are in the kitchen.\n\nIF SOMETHING BREAKS\n\nThe espresso machine has a service contract; the number is taped inside the\ncupboard door under the sink. Do not attempt to open the boiler. For anything\nelse, tell the owner and she will decide whether it is worth repairing.\n",
+          "metadata": {
+            "source": "staff_handbook.txt"
+          },
+          "distance": 0.18741172552108765
+        }
+      ],
+      "latency_seconds": 0.03711999999723048,
+      "context_characters": 4289,
+      "expected_sources": [
+        "menu_drinks.txt",
+        "allergens.txt"
+      ],
+      "source_coverage_proxy": 0.5,
+      "duplicate_source_hits": 0,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Flat white costs $4.00",
+            "supporting_hit_ids": [
+              "menu_drinks.txt"
+            ]
+          },
+          {
+            "fact": "Oat milk is available at no extra charge",
+            "supporting_hit_ids": []
+          },
+          {
+            "fact": "Every espresso drink can be made with oat or soy milk",
+            "supporting_hit_ids": []
+          }
+        ],
+        "useful_hit_ids": [
+          "menu_drinks.txt"
+        ],
+        "useful_hit_count": 1,
+        "supplementary_useful_hit_ids": [],
+        "useful_hit_precision": 0.3333333333333333,
+        "required_fact_coverage": 0.3333333333333333,
+        "notes": ""
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "Which food options are plant-based, and are there conditions?",
+      "mode": "baseline",
+      "k": 3,
+      "hits": [
+        {
+          "id": "allergens.txt",
+          "text": "The Wandering Kettle - Ingredients and Dietary Notes\n\nPLEASE TELL US\n\nTell the person at the register before you order. The kitchen is small and we\nwould rather adjust a dish than apologise for one.\n\nWITHOUT MILK\n\nOat milk and soy milk are both available at no extra charge, and every\nespresso drink can be made with either. The thick drinking chocolate is made\nwith dairy and cannot be changed, because the recipe depends on it.\n\nThe banana bread and the lemon poppy seed cake both contain butter. The\nroasted vegetable sandwich and the rice porridge contain no dairy at all.\n\nWITHOUT WHEAT\n\nWe have no gluten free bread. The rice porridge and the soup of the day are\nusually safe, but the soup sometimes uses a stock that contains barley, so ask\non the day. Pastries all contain wheat.\n\nNUTS\n\nAlmond croissants are made with almond paste and are handled on the same\nsurface as the other pastries. If a nut allergy is severe, we cannot promise\nthat any item from the pastry case is free of traces.\n\nWe do not use peanuts anywhere in the kitchen.\n\nWITHOUT ANIMAL PRODUCTS\n\nFully plant based at the moment: the roasted vegetable and hummus sandwich,\nthe mushroom toast if we leave off the butter, the rice porridge, and the\nyuzu soda. Most days the soup is as well, but not always.\n\nEGGS\n\nEgg salad and the scrambled eggs are the obvious ones. The croissant and the\ncinnamon roll are brushed with egg wash before baking.\n\nA NOTE ON THE KITCHEN\n\nOne preparation surface, one oven, one small sink. Everything is handled near\neverything else, so we cannot describe any item as free from traces of the\nthings listed above.\n",
+          "metadata": {
+            "source": "allergens.txt"
+          },
+          "distance": 0.18330132961273193
+        },
+        {
+          "id": "menu_food.txt",
+          "text": "The Wandering Kettle - Food Menu\n\nALL DAY PLATES\n\nSoft scrambled eggs on sourdough - $6.20\nMushroom toast with thyme - $6.60\nSoup of the day with bread - $5.40\nRice porridge with pickled plum - $5.00\n\nThe soup changes daily and is written on the small slate by the register. On\nMondays it is almost always root vegetable. The kitchen stops taking plate\norders thirty minutes before closing, so arrive earlier if you are hungry.\n\nSANDWICHES\n\nHam and comte on baguette - $5.80\nRoasted vegetable and hummus - $5.60\nEgg salad on milk bread - $4.90\nTuna and cucumber - $5.40\n\nSandwiches are made to order and take about eight minutes. If you are in a\nhurry, tell the person at the register and they will suggest something from\nthe pastry case instead.\n\nPASTRY CASE\n\nCroissant - $2.50\nAlmond croissant - $3.20\nCinnamon roll - $3.10\nLemon poppy seed cake - $2.90\nBanana bread - $2.80\n\nPastries are delivered at seven in the morning from a bakery two streets away.\nWhatever is left after four in the afternoon is sold at half price. Almond\ncroissants usually disappear before noon on weekends.\n\nThe banana bread is the only item we bake ourselves, using fruit that has gone\ntoo soft to serve any other way.\n",
+          "metadata": {
+            "source": "menu_food.txt"
+          },
+          "distance": 0.18716275691986084
+        },
+        {
+          "id": "menu_drinks.txt",
+          "text": "The Wandering Kettle - Drink Menu\n\nESPRESSO BAR\n\nEspresso - $2.80\nAmericano - $3.20\nFlat White - $4.00\nCafe Latte - $4.20\nMocha - $4.60\n\nEvery espresso drink is pulled from our house blend, \"Harbour Fog\". We roast\nit downstairs every Tuesday morning, so Wednesday is usually the best day to\ntaste it. Espresso drinks arrive steaming in a heavy ceramic cup that keeps\nits temperature for a good twenty minutes. Ask for it over ice and we will\npour the same shot over a tall glass of cubes instead.\n\nBREWED COFFEE\n\nPour-over, single origin, rotates weekly - $4.40\nCold brew, steeped eighteen hours - $4.00\nRefill of the day's brewed coffee - $1.00\n\nThe single origin changes every Monday. In winter we lean toward Guatemalan\nbeans with a heavier body; in summer we pour something brighter from Ethiopia.\nAsk the barista what is open right now and they will offer you a small taste\nbefore you commit to a cup.\n\nTEA AND OTHER THINGS\n\nAssam with steamed milk - $3.60\nGenmaicha - $3.40\nChamomile with honey - $3.50\nThick drinking chocolate - $4.80\nYuzu soda - $3.90\n\nThe drinking chocolate is our most requested item once the temperature drops\nbelow ten degrees. It is closer to melted chocolate than to cocoa, and we\nserve it in a small cup because most people cannot finish a large one.\n\nChamomile and genmaicha are both caffeine free, which makes them the usual\nchoice for our late evening regulars.\n",
+          "metadata": {
+            "source": "menu_drinks.txt"
+          },
+          "distance": 0.21196210384368896
+        }
+      ],
+      "latency_seconds": 0.0212383999969461,
+      "context_characters": 4214,
+      "expected_sources": [
+        "menu_food.txt",
+        "allergens.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 0,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Roasted vegetable and hummus sandwich is fully plant based",
+            "supporting_hit_ids": [
+              "allergens.txt"
+            ]
+          },
+          {
+            "fact": "Mushroom toast is plant based if butter is left off",
+            "supporting_hit_ids": [
+              "allergens.txt"
+            ]
+          },
+          {
+            "fact": "Rice porridge is fully plant based",
+            "supporting_hit_ids": [
+              "allergens.txt"
+            ]
+          },
+          {
+            "fact": "Soup is plant based most days but not always",
+            "supporting_hit_ids": [
+              "allergens.txt"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "allergens.txt",
+          "menu_food.txt"
+        ],
+        "useful_hit_count": 2,
+        "supplementary_useful_hit_ids": [
+          "menu_food.txt"
+        ],
+        "useful_hit_precision": 0.6666666666666666,
+        "required_fact_coverage": 1.0,
+        "notes": "Q3's WITHOUT MILK chunk is not proof of plant-based status. The food-menu hit usefully establishes daily soup variation, an additional condition beyond the four scored facts."
+      }
+    },
+    {
+      "id": "Q4",
+      "question": "Can I park myself here with a laptop for a couple of hours?",
+      "mode": "baseline",
+      "k": 3,
+      "hits": [
+        {
+          "id": "hours_access.txt",
+          "text": "The Wandering Kettle - Hours and Directions\n\nWHEN WE ARE OPEN\n\nMonday: 8:00 to 18:00\nTuesday: 8:00 to 18:00\nWednesday: closed\nThursday: 8:00 to 20:00\nFriday: 8:00 to 22:00\nSaturday: 9:00 to 22:00\nSunday: 9:00 to 17:00\n\nWe are closed every Wednesday because that is when the roasting happens and\nthe whole ground floor smells of smoke. We also close for the first week of\nJanuary and for three days in mid August.\n\nThe last order is taken fifteen minutes before we lock the door.\n\nWHERE WE ARE\n\n3-14-2 Kitasawa, second floor, above the bicycle repair shop. There is no\nsign at street level, only a green door with a small kettle painted on it.\nTake the stairs on the left of the shop entrance.\n\nGETTING HERE\n\nThe nearest station is Kitasawa on the Inokashira line, about six minutes on\nfoot. Leave by the south exit, walk toward the river, and turn right at the\nsecond traffic light.\n\nFrom Shibuya it is roughly fifteen minutes by train and then the walk above.\n\nPARKING AND BICYCLES\n\nWe have no car park. The coin lot behind the post office charges $2.00 per\nhour and is the closest option.\n\nBicycles can be left in the rack beside the green door. There is room for\nabout eight. On weekend afternoons it fills up, and the police do ticket\nbicycles left on the pavement itself.\n",
+          "metadata": {
+            "source": "hours_access.txt"
+          },
+          "distance": 0.1935715675354004
+        },
+        {
+          "id": "faq.txt",
+          "text": "\nThe Wandering Kettle - Questions We Get Asked\n\nCAN I STAY AND WORK?\n\nYes, on most days. We ask for one order every ninety minutes, and we ask you\nto move to a smaller table if the room fills up. On Friday and Saturday after\nsix in the evening we put the laptops away and the room becomes a place for\nconversation instead.\n\nIS THERE WIRELESS INTERNET?\n\nYes. The network is called kettle-guest and the password is printed on the\nback of the paper coaster under your cup. It changes every month.\n\nPOWER OUTLETS\n\nThere are six sockets along the window bench and two more beside the shelf of\nsecondhand books. The four small tables in the middle of the room have none,\nwhich is deliberate.\n\nDO YOU TAKE RESERVATIONS?\n\nNot for one or two people. For groups of five or more, send a message the day\nbefore and we will hold the long table by the window.\n\nPAYMENT\n\nCash, all the usual contactless cards, and the two common QR payment apps.\nWe do not accept cheques or foreign currency. There is no minimum spend for\ncard payment and we do not add a service charge.\n\nANIMALS\n\nDogs are welcome on the small terrace at the top of the stairs, but not\ninside the room itself. There is a water bowl by the terrace door. Assistance\nanimals are welcome anywhere.\n\nCHILDREN\n\nVery welcome. We have two high chairs and a box of wooden blocks under the\nbook shelf. We do not have a changing table.\n\nTAKEAWAY\n\nEverything on the drink menu can go in a paper cup. Bring your own container\nand we take 50 cents off. We stopped offering plastic lids in 2023.\n\nLOST PROPERTY\n\nAnything left behind is kept in a crate behind the counter for one month.\nUmbrellas, mostly.\n",
+          "metadata": {
+            "source": "faq.txt"
+          },
+          "distance": 0.20452511310577393
+        },
+        {
+          "id": "menu_food.txt",
+          "text": "The Wandering Kettle - Food Menu\n\nALL DAY PLATES\n\nSoft scrambled eggs on sourdough - $6.20\nMushroom toast with thyme - $6.60\nSoup of the day with bread - $5.40\nRice porridge with pickled plum - $5.00\n\nThe soup changes daily and is written on the small slate by the register. On\nMondays it is almost always root vegetable. The kitchen stops taking plate\norders thirty minutes before closing, so arrive earlier if you are hungry.\n\nSANDWICHES\n\nHam and comte on baguette - $5.80\nRoasted vegetable and hummus - $5.60\nEgg salad on milk bread - $4.90\nTuna and cucumber - $5.40\n\nSandwiches are made to order and take about eight minutes. If you are in a\nhurry, tell the person at the register and they will suggest something from\nthe pastry case instead.\n\nPASTRY CASE\n\nCroissant - $2.50\nAlmond croissant - $3.20\nCinnamon roll - $3.10\nLemon poppy seed cake - $2.90\nBanana bread - $2.80\n\nPastries are delivered at seven in the morning from a bakery two streets away.\nWhatever is left after four in the afternoon is sold at half price. Almond\ncroissants usually disappear before noon on weekends.\n\nThe banana bread is the only item we bake ourselves, using fruit that has gone\ntoo soft to serve any other way.\n",
+          "metadata": {
+            "source": "menu_food.txt"
+          },
+          "distance": 0.21483296155929565
+        }
+      ],
+      "latency_seconds": 0.03307240000140155,
+      "context_characters": 4118,
+      "expected_sources": [
+        "faq.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 0,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Staying and working is allowed on most days",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          },
+          {
+            "fact": "One order is requested every ninety minutes",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          },
+          {
+            "fact": "Guests may be asked to move to a smaller table if the room fills",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          },
+          {
+            "fact": "Friday and Saturday after 18:00 laptops are put away",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "faq.txt"
+        ],
+        "useful_hit_count": 1,
+        "supplementary_useful_hit_ids": [],
+        "useful_hit_precision": 0.3333333333333333,
+        "required_fact_coverage": 1.0,
+        "notes": ""
+      }
+    },
+    {
+      "id": "Q5",
+      "question": "Can I bring my dog and sit outside?",
+      "mode": "baseline",
+      "k": 3,
+      "hits": [
+        {
+          "id": "faq.txt",
+          "text": "\nThe Wandering Kettle - Questions We Get Asked\n\nCAN I STAY AND WORK?\n\nYes, on most days. We ask for one order every ninety minutes, and we ask you\nto move to a smaller table if the room fills up. On Friday and Saturday after\nsix in the evening we put the laptops away and the room becomes a place for\nconversation instead.\n\nIS THERE WIRELESS INTERNET?\n\nYes. The network is called kettle-guest and the password is printed on the\nback of the paper coaster under your cup. It changes every month.\n\nPOWER OUTLETS\n\nThere are six sockets along the window bench and two more beside the shelf of\nsecondhand books. The four small tables in the middle of the room have none,\nwhich is deliberate.\n\nDO YOU TAKE RESERVATIONS?\n\nNot for one or two people. For groups of five or more, send a message the day\nbefore and we will hold the long table by the window.\n\nPAYMENT\n\nCash, all the usual contactless cards, and the two common QR payment apps.\nWe do not accept cheques or foreign currency. There is no minimum spend for\ncard payment and we do not add a service charge.\n\nANIMALS\n\nDogs are welcome on the small terrace at the top of the stairs, but not\ninside the room itself. There is a water bowl by the terrace door. Assistance\nanimals are welcome anywhere.\n\nCHILDREN\n\nVery welcome. We have two high chairs and a box of wooden blocks under the\nbook shelf. We do not have a changing table.\n\nTAKEAWAY\n\nEverything on the drink menu can go in a paper cup. Bring your own container\nand we take 50 cents off. We stopped offering plastic lids in 2023.\n\nLOST PROPERTY\n\nAnything left behind is kept in a crate behind the counter for one month.\nUmbrellas, mostly.\n",
+          "metadata": {
+            "source": "faq.txt"
+          },
+          "distance": 0.19779443740844727
+        },
+        {
+          "id": "allergens.txt",
+          "text": "The Wandering Kettle - Ingredients and Dietary Notes\n\nPLEASE TELL US\n\nTell the person at the register before you order. The kitchen is small and we\nwould rather adjust a dish than apologise for one.\n\nWITHOUT MILK\n\nOat milk and soy milk are both available at no extra charge, and every\nespresso drink can be made with either. The thick drinking chocolate is made\nwith dairy and cannot be changed, because the recipe depends on it.\n\nThe banana bread and the lemon poppy seed cake both contain butter. The\nroasted vegetable sandwich and the rice porridge contain no dairy at all.\n\nWITHOUT WHEAT\n\nWe have no gluten free bread. The rice porridge and the soup of the day are\nusually safe, but the soup sometimes uses a stock that contains barley, so ask\non the day. Pastries all contain wheat.\n\nNUTS\n\nAlmond croissants are made with almond paste and are handled on the same\nsurface as the other pastries. If a nut allergy is severe, we cannot promise\nthat any item from the pastry case is free of traces.\n\nWe do not use peanuts anywhere in the kitchen.\n\nWITHOUT ANIMAL PRODUCTS\n\nFully plant based at the moment: the roasted vegetable and hummus sandwich,\nthe mushroom toast if we leave off the butter, the rice porridge, and the\nyuzu soda. Most days the soup is as well, but not always.\n\nEGGS\n\nEgg salad and the scrambled eggs are the obvious ones. The croissant and the\ncinnamon roll are brushed with egg wash before baking.\n\nA NOTE ON THE KITCHEN\n\nOne preparation surface, one oven, one small sink. Everything is handled near\neverything else, so we cannot describe any item as free from traces of the\nthings listed above.\n",
+          "metadata": {
+            "source": "allergens.txt"
+          },
+          "distance": 0.22511184215545654
+        },
+        {
+          "id": "hours_access.txt",
+          "text": "The Wandering Kettle - Hours and Directions\n\nWHEN WE ARE OPEN\n\nMonday: 8:00 to 18:00\nTuesday: 8:00 to 18:00\nWednesday: closed\nThursday: 8:00 to 20:00\nFriday: 8:00 to 22:00\nSaturday: 9:00 to 22:00\nSunday: 9:00 to 17:00\n\nWe are closed every Wednesday because that is when the roasting happens and\nthe whole ground floor smells of smoke. We also close for the first week of\nJanuary and for three days in mid August.\n\nThe last order is taken fifteen minutes before we lock the door.\n\nWHERE WE ARE\n\n3-14-2 Kitasawa, second floor, above the bicycle repair shop. There is no\nsign at street level, only a green door with a small kettle painted on it.\nTake the stairs on the left of the shop entrance.\n\nGETTING HERE\n\nThe nearest station is Kitasawa on the Inokashira line, about six minutes on\nfoot. Leave by the south exit, walk toward the river, and turn right at the\nsecond traffic light.\n\nFrom Shibuya it is roughly fifteen minutes by train and then the walk above.\n\nPARKING AND BICYCLES\n\nWe have no car park. The coin lot behind the post office charges $2.00 per\nhour and is the closest option.\n\nBicycles can be left in the rack beside the green door. There is room for\nabout eight. On weekend afternoons it fills up, and the police do ticket\nbicycles left on the pavement itself.\n",
+          "metadata": {
+            "source": "hours_access.txt"
+          },
+          "distance": 0.23372697830200195
+        }
+      ],
+      "latency_seconds": 0.02245240000047488,
+      "context_characters": 4537,
+      "expected_sources": [
+        "faq.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 0,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Dogs are welcome on the small terrace at the top of the stairs",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          },
+          {
+            "fact": "Ordinary dogs are not allowed inside the room",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          },
+          {
+            "fact": "Assistance animals are welcome anywhere",
+            "supporting_hit_ids": [
+              "faq.txt"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "faq.txt"
+        ],
+        "useful_hit_count": 1,
+        "supplementary_useful_hit_ids": [],
+        "useful_hit_precision": 0.3333333333333333,
+        "required_fact_coverage": 1.0,
+        "notes": ""
+      }
+    },
+    {
+      "id": "Q1",
+      "question": "What time do you close on Sunday, and when is the last order?",
+      "mode": "chunked",
+      "k": 3,
+      "hits": [
+        {
+          "id": "hours_access.txt::when-we-are-open::0",
+          "text": "The Wandering Kettle - Hours and Directions\n\nWHEN WE ARE OPEN\n\nMonday: 8:00 to 18:00\nTuesday: 8:00 to 18:00\nWednesday: closed\nThursday: 8:00 to 20:00\nFriday: 8:00 to 22:00\nSaturday: 9:00 to 22:00\nSunday: 9:00 to 17:00\n\nWe are closed every Wednesday because that is when the roasting happens and\nthe whole ground floor smells of smoke. We also close for the first week of\nJanuary and for three days in mid August.\n\nThe last order is taken fifteen minutes before we lock the door.",
+          "metadata": {
+            "token_count": 112,
+            "chunk_index": 0,
+            "source": "hours_access.txt",
+            "section": "WHEN WE ARE OPEN",
+            "title": "The Wandering Kettle - Hours and Directions"
+          },
+          "distance": 0.14359384775161743
+        },
+        {
+          "id": "faq.txt::can-i-stay-and-work::0",
+          "text": "The Wandering Kettle - Questions We Get Asked\n\nCAN I STAY AND WORK?\n\nYes, on most days. We ask for one order every ninety minutes, and we ask you\nto move to a smaller table if the room fills up. On Friday and Saturday after\nsix in the evening we put the laptops away and the room becomes a place for\nconversation instead.",
+          "metadata": {
+            "token_count": 82,
+            "source": "faq.txt",
+            "chunk_index": 0,
+            "section": "CAN I STAY AND WORK?",
+            "title": "The Wandering Kettle - Questions We Get Asked"
+          },
+          "distance": 0.14395207166671753
+        },
+        {
+          "id": "staff_handbook.txt::closing::0",
+          "text": "The Wandering Kettle - Notes for Staff\n\nCLOSING\n\nLast order is fifteen minutes before the posted closing time. After the final\ncustomer leaves: backflush the machine, empty and rinse the drip tray, run the\ngrinder empty, wipe the steam wands, take the cash to the safe upstairs, and\nput the milk that will not survive until tomorrow into the staff fridge.\n\nTurn the water heater off at the wall. It has been left on twice and it is\nexpensive.",
+          "metadata": {
+            "chunk_index": 0,
+            "token_count": 117,
+            "title": "The Wandering Kettle - Notes for Staff",
+            "source": "staff_handbook.txt",
+            "section": "CLOSING"
+          },
+          "distance": 0.15703344345092773
+        }
+      ],
+      "latency_seconds": 0.063087300000916,
+      "context_characters": 1241,
+      "expected_sources": [
+        "hours_access.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 0,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Sunday closing time is 17:00",
+            "supporting_hit_ids": [
+              "hours_access.txt::when-we-are-open::0"
+            ]
+          },
+          {
+            "fact": "last order is taken 15 minutes before closing",
+            "supporting_hit_ids": [
+              "hours_access.txt::when-we-are-open::0",
+              "staff_handbook.txt::closing::0"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "hours_access.txt::when-we-are-open::0",
+          "staff_handbook.txt::closing::0"
+        ],
+        "useful_hit_count": 2,
+        "supplementary_useful_hit_ids": [],
+        "useful_hit_precision": 0.6666666666666666,
+        "required_fact_coverage": 1.0,
+        "notes": ""
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "How much is a flat white, and can I swap to oat milk?",
+      "mode": "chunked",
+      "k": 3,
+      "hits": [
+        {
+          "id": "allergens.txt::without-milk::0",
+          "text": "The Wandering Kettle - Ingredients and Dietary Notes\n\nWITHOUT MILK\n\nOat milk and soy milk are both available at no extra charge, and every\nespresso drink can be made with either. The thick drinking chocolate is made\nwith dairy and cannot be changed, because the recipe depends on it.\n\nThe banana bread and the lemon poppy seed cake both contain butter. The\nroasted vegetable sandwich and the rice porridge contain no dairy at all.",
+          "metadata": {
+            "chunk_index": 0,
+            "token_count": 104,
+            "source": "allergens.txt",
+            "section": "WITHOUT MILK",
+            "title": "The Wandering Kettle - Ingredients and Dietary Notes"
+          },
+          "distance": 0.16635477542877197
+        },
+        {
+          "id": "faq.txt::can-i-stay-and-work::0",
+          "text": "The Wandering Kettle - Questions We Get Asked\n\nCAN I STAY AND WORK?\n\nYes, on most days. We ask for one order every ninety minutes, and we ask you\nto move to a smaller table if the room fills up. On Friday and Saturday after\nsix in the evening we put the laptops away and the room becomes a place for\nconversation instead.",
+          "metadata": {
+            "token_count": 82,
+            "source": "faq.txt",
+            "section": "CAN I STAY AND WORK?",
+            "chunk_index": 0,
+            "title": "The Wandering Kettle - Questions We Get Asked"
+          },
+          "distance": 0.17432820796966553
+        },
+        {
+          "id": "menu_drinks.txt::espresso-bar::0",
+          "text": "The Wandering Kettle - Drink Menu\n\nESPRESSO BAR\n\nEspresso - $2.80\nAmericano - $3.20\nFlat White - $4.00\nCafe Latte - $4.20\nMocha - $4.60\n\nEvery espresso drink is pulled from our house blend, \"Harbour Fog\". We roast\nit downstairs every Tuesday morning, so Wednesday is usually the best day to\ntaste it. Espresso drinks arrive steaming in a heavy ceramic cup that keeps\nits temperature for a good twenty minutes. Ask for it over ice and we will\npour the same shot over a tall glass of cubes instead.",
+          "metadata": {
+            "token_count": 129,
+            "chunk_index": 0,
+            "section": "ESPRESSO BAR",
+            "title": "The Wandering Kettle - Drink Menu",
+            "source": "menu_drinks.txt"
+          },
+          "distance": 0.17655575275421143
+        }
+      ],
+      "latency_seconds": 0.03178640000260202,
+      "context_characters": 1247,
+      "expected_sources": [
+        "menu_drinks.txt",
+        "allergens.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 0,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Flat white costs $4.00",
+            "supporting_hit_ids": [
+              "menu_drinks.txt::espresso-bar::0"
+            ]
+          },
+          {
+            "fact": "Oat milk is available at no extra charge",
+            "supporting_hit_ids": [
+              "allergens.txt::without-milk::0"
+            ]
+          },
+          {
+            "fact": "Every espresso drink can be made with oat or soy milk",
+            "supporting_hit_ids": [
+              "allergens.txt::without-milk::0"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "allergens.txt::without-milk::0",
+          "menu_drinks.txt::espresso-bar::0"
+        ],
+        "useful_hit_count": 2,
+        "supplementary_useful_hit_ids": [],
+        "useful_hit_precision": 0.6666666666666666,
+        "required_fact_coverage": 1.0,
+        "notes": ""
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "Which food options are plant-based, and are there conditions?",
+      "mode": "chunked",
+      "k": 3,
+      "hits": [
+        {
+          "id": "allergens.txt::without-animal-products::0",
+          "text": "The Wandering Kettle - Ingredients and Dietary Notes\n\nWITHOUT ANIMAL PRODUCTS\n\nFully plant based at the moment: the roasted vegetable and hummus sandwich,\nthe mushroom toast if we leave off the butter, the rice porridge, and the\nyuzu soda. Most days the soup is as well, but not always.",
+          "metadata": {
+            "title": "The Wandering Kettle - Ingredients and Dietary Notes",
+            "token_count": 80,
+            "section": "WITHOUT ANIMAL PRODUCTS",
+            "source": "allergens.txt",
+            "chunk_index": 0
+          },
+          "distance": 0.1587820053100586
+        },
+        {
+          "id": "allergens.txt::without-milk::0",
+          "text": "The Wandering Kettle - Ingredients and Dietary Notes\n\nWITHOUT MILK\n\nOat milk and soy milk are both available at no extra charge, and every\nespresso drink can be made with either. The thick drinking chocolate is made\nwith dairy and cannot be changed, because the recipe depends on it.\n\nThe banana bread and the lemon poppy seed cake both contain butter. The\nroasted vegetable sandwich and the rice porridge contain no dairy at all.",
+          "metadata": {
+            "source": "allergens.txt",
+            "token_count": 104,
+            "section": "WITHOUT MILK",
+            "chunk_index": 0,
+            "title": "The Wandering Kettle - Ingredients and Dietary Notes"
+          },
+          "distance": 0.17529034614562988
+        },
+        {
+          "id": "menu_food.txt::all-day-plates::0",
+          "text": "The Wandering Kettle - Food Menu\n\nALL DAY PLATES\n\nSoft scrambled eggs on sourdough - $6.20\nMushroom toast with thyme - $6.60\nSoup of the day with bread - $5.40\nRice porridge with pickled plum - $5.00\n\nThe soup changes daily and is written on the small slate by the register. On\nMondays it is almost always root vegetable. The kitchen stops taking plate\norders thirty minutes before closing, so arrive earlier if you are hungry.",
+          "metadata": {
+            "title": "The Wandering Kettle - Food Menu",
+            "token_count": 119,
+            "section": "ALL DAY PLATES",
+            "chunk_index": 0,
+            "source": "menu_food.txt"
+          },
+          "distance": 0.19194447994232178
+        }
+      ],
+      "latency_seconds": 0.026167300002271077,
+      "context_characters": 1143,
+      "expected_sources": [
+        "menu_food.txt",
+        "allergens.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 1,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Roasted vegetable and hummus sandwich is fully plant based",
+            "supporting_hit_ids": [
+              "allergens.txt::without-animal-products::0"
+            ]
+          },
+          {
+            "fact": "Mushroom toast is plant based if butter is left off",
+            "supporting_hit_ids": [
+              "allergens.txt::without-animal-products::0"
+            ]
+          },
+          {
+            "fact": "Rice porridge is fully plant based",
+            "supporting_hit_ids": [
+              "allergens.txt::without-animal-products::0"
+            ]
+          },
+          {
+            "fact": "Soup is plant based most days but not always",
+            "supporting_hit_ids": [
+              "allergens.txt::without-animal-products::0"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "allergens.txt::without-animal-products::0",
+          "menu_food.txt::all-day-plates::0"
+        ],
+        "useful_hit_count": 2,
+        "supplementary_useful_hit_ids": [
+          "menu_food.txt::all-day-plates::0"
+        ],
+        "useful_hit_precision": 0.6666666666666666,
+        "required_fact_coverage": 1.0,
+        "notes": "Q3's WITHOUT MILK chunk is not proof of plant-based status. The food-menu hit usefully establishes daily soup variation, an additional condition beyond the four scored facts."
+      }
+    },
+    {
+      "id": "Q4",
+      "question": "Can I park myself here with a laptop for a couple of hours?",
+      "mode": "chunked",
+      "k": 3,
+      "hits": [
+        {
+          "id": "faq.txt::can-i-stay-and-work::0",
+          "text": "The Wandering Kettle - Questions We Get Asked\n\nCAN I STAY AND WORK?\n\nYes, on most days. We ask for one order every ninety minutes, and we ask you\nto move to a smaller table if the room fills up. On Friday and Saturday after\nsix in the evening we put the laptops away and the room becomes a place for\nconversation instead.",
+          "metadata": {
+            "source": "faq.txt",
+            "chunk_index": 0,
+            "section": "CAN I STAY AND WORK?",
+            "token_count": 82,
+            "title": "The Wandering Kettle - Questions We Get Asked"
+          },
+          "distance": 0.15527468919754028
+        },
+        {
+          "id": "hours_access.txt::parking-and-bicycles::0",
+          "text": "The Wandering Kettle - Hours and Directions\n\nPARKING AND BICYCLES\n\nWe have no car park. The coin lot behind the post office charges $2.00 per\nhour and is the closest option.\n\nBicycles can be left in the rack beside the green door. There is room for\nabout eight. On weekend afternoons it fills up, and the police do ticket\nbicycles left on the pavement itself.",
+          "metadata": {
+            "token_count": 94,
+            "source": "hours_access.txt",
+            "title": "The Wandering Kettle - Hours and Directions",
+            "section": "PARKING AND BICYCLES",
+            "chunk_index": 0
+          },
+          "distance": 0.1639653444290161
+        },
+        {
+          "id": "staff_handbook.txt::shifts::0",
+          "text": "The Wandering Kettle - Notes for Staff\n\nSHIFTS\n\nTwo people on the floor at all times, three on Friday and Saturday evenings.\nSwap shifts freely, but write the swap on the paper calendar in the back room\nso that nobody has to guess.\n\nBreaks are thirty minutes for a shift over five hours, taken upstairs and not\nbehind the counter.",
+          "metadata": {
+            "title": "The Wandering Kettle - Notes for Staff",
+            "section": "SHIFTS",
+            "source": "staff_handbook.txt",
+            "chunk_index": 0,
+            "token_count": 86
+          },
+          "distance": 0.18835902214050293
+        }
+      ],
+      "latency_seconds": 0.025267200002417667,
+      "context_characters": 1010,
+      "expected_sources": [
+        "faq.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 0,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Staying and working is allowed on most days",
+            "supporting_hit_ids": [
+              "faq.txt::can-i-stay-and-work::0"
+            ]
+          },
+          {
+            "fact": "One order is requested every ninety minutes",
+            "supporting_hit_ids": [
+              "faq.txt::can-i-stay-and-work::0"
+            ]
+          },
+          {
+            "fact": "Guests may be asked to move to a smaller table if the room fills",
+            "supporting_hit_ids": [
+              "faq.txt::can-i-stay-and-work::0"
+            ]
+          },
+          {
+            "fact": "Friday and Saturday after 18:00 laptops are put away",
+            "supporting_hit_ids": [
+              "faq.txt::can-i-stay-and-work::0"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "faq.txt::can-i-stay-and-work::0"
+        ],
+        "useful_hit_count": 1,
+        "supplementary_useful_hit_ids": [],
+        "useful_hit_precision": 0.3333333333333333,
+        "required_fact_coverage": 1.0,
+        "notes": ""
+      }
+    },
+    {
+      "id": "Q5",
+      "question": "Can I bring my dog and sit outside?",
+      "mode": "chunked",
+      "k": 3,
+      "hits": [
+        {
+          "id": "faq.txt::animals::0",
+          "text": "The Wandering Kettle - Questions We Get Asked\n\nANIMALS\n\nDogs are welcome on the small terrace at the top of the stairs, but not\ninside the room itself. There is a water bowl by the terrace door. Assistance\nanimals are welcome anywhere.",
+          "metadata": {
+            "source": "faq.txt",
+            "token_count": 61,
+            "title": "The Wandering Kettle - Questions We Get Asked",
+            "section": "ANIMALS",
+            "chunk_index": 0
+          },
+          "distance": 0.17368173599243164
+        },
+        {
+          "id": "faq.txt::can-i-stay-and-work::0",
+          "text": "The Wandering Kettle - Questions We Get Asked\n\nCAN I STAY AND WORK?\n\nYes, on most days. We ask for one order every ninety minutes, and we ask you\nto move to a smaller table if the room fills up. On Friday and Saturday after\nsix in the evening we put the laptops away and the room becomes a place for\nconversation instead.",
+          "metadata": {
+            "section": "CAN I STAY AND WORK?",
+            "token_count": 82,
+            "source": "faq.txt",
+            "chunk_index": 0,
+            "title": "The Wandering Kettle - Questions We Get Asked"
+          },
+          "distance": 0.18889665603637695
+        },
+        {
+          "id": "faq.txt::children::0",
+          "text": "The Wandering Kettle - Questions We Get Asked\n\nCHILDREN\n\nVery welcome. We have two high chairs and a box of wooden blocks under the\nbook shelf. We do not have a changing table.",
+          "metadata": {
+            "token_count": 50,
+            "source": "faq.txt",
+            "title": "The Wandering Kettle - Questions We Get Asked",
+            "section": "CHILDREN",
+            "chunk_index": 0
+          },
+          "distance": 0.19513297080993652
+        }
+      ],
+      "latency_seconds": 0.025149200002488215,
+      "context_characters": 732,
+      "expected_sources": [
+        "faq.txt"
+      ],
+      "source_coverage_proxy": 1.0,
+      "duplicate_source_hits": 2,
+      "assessment": {
+        "status": "source-reviewed by implementation agent",
+        "review_date": "2026-11-29",
+        "criterion": "A useful hit directly supports a complete required statement or a relevant daily-soup condition; related terms alone do not count.",
+        "fact_support": [
+          {
+            "fact": "Dogs are welcome on the small terrace at the top of the stairs",
+            "supporting_hit_ids": [
+              "faq.txt::animals::0"
+            ]
+          },
+          {
+            "fact": "Ordinary dogs are not allowed inside the room",
+            "supporting_hit_ids": [
+              "faq.txt::animals::0"
+            ]
+          },
+          {
+            "fact": "Assistance animals are welcome anywhere",
+            "supporting_hit_ids": [
+              "faq.txt::animals::0"
+            ]
+          }
+        ],
+        "useful_hit_ids": [
+          "faq.txt::animals::0"
+        ],
+        "useful_hit_count": 1,
+        "supplementary_useful_hit_ids": [],
+        "useful_hit_precision": 0.3333333333333333,
+        "required_fact_coverage": 1.0,
+        "notes": ""
+      }
+    }
+  ],
+  "semantic_exact_phrase": {
+    "question": "Can I park myself here with a laptop for a couple of hours?",
+    "exact_phrase_matches": []
+  },
+  "review_summary": {
+    "method": "Source review by implementation agent, pinned corpus and observed hits; independent assessor verification remains appropriate.",
+    "baseline_total_characters": 21031,
+    "chunked_total_characters": 5373,
+    "context_reduction_fraction": 0.7445199942941372,
+    "baseline_mean_useful_precision": 0.4,
+    "chunked_mean_useful_precision": 0.5333333333333333,
+    "baseline_macro_fact_coverage": 0.8666666666666666,
+    "chunked_macro_fact_coverage": 1.0,
+    "tradeoff": "Q5 returns three FAQ chunks but only ANIMALS is useful. Q3 repeats one source. Full-document follow-up remains useful for allergy caveats outside the retrieved section. Q2 baseline K=3 misses milk substitution; K=5 recovers it at substantially larger context size."
+  }
+}

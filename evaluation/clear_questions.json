@@ -1,0 +1,11 @@
+{
+  "description": "Supplementary clear-language demo questions, not a same-query replacement for evaluation/questions.json. Original fixture failures remain recorded. Expectations below are source labels, not measured outcomes.",
+  "cases": [
+    {"id":"Q1","question":"When does the cafe close on Sundays? How many minutes before closing is the last order?","expected_sources":["hours_access.txt"],"required_facts":["Sunday closing 17:00","Last order fifteen minutes before closing"]},
+    {"id":"Q2","question":"What is the flat white price? Which milk substitutions are available for espresso drinks, and do they cost extra?","expected_sources":["menu_drinks.txt","allergens.txt"],"required_facts":["Flat white $4.00","Oat or soy milk for all espresso drinks","No extra charge"]},
+    {"id":"Q3","question":"Which sandwiches are listed on the cafe menu, and what is the price of each?","expected_sources":["menu_food.txt"],"required_facts":["Ham and comte on baguette $5.80","Roasted vegetable and hummus $5.60","Egg salad on milk bread $4.90","Tuna and cucumber $5.40"]},
+    {"id":"Q4","question":"May I stay and work on my laptop at the cafe for a couple of hours? What conditions apply?","expected_sources":["faq.txt"],"required_facts":["Allowed most days","One order every ninety minutes","Move to a smaller table if the room fills","No laptops Friday and Saturday after six in the evening"]},
+    {"id":"Q5","question":"Are ordinary pet dogs allowed on the terrace or indoors? How are assistance animals treated?","expected_sources":["faq.txt"],"required_facts":["Dogs welcome on terrace","Ordinary pet dogs not indoors","Assistance animals welcome anywhere"]},
+    {"id":"Q6","question":"Do the provided cafe documents specify the guest Wi-Fi download speed in Mbps?","expected_sources":["faq.txt"],"required_facts":["No numerical Wi-Fi download speed is provided"],"purpose":"Alternate unsupported-information test; original personal-mobile question remains in the primary fixture and captures"}
+  ]
+}
